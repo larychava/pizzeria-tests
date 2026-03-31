@@ -1,0 +1,17 @@
+[INFO][2026-03-29 19:08:28,152][WDM] ====== WebDriver manager ======
+[INFO][2026-03-29 19:08:30,998][WDM] Get LATEST chromedriver version for google-chrome
+[INFO][2026-03-29 19:08:31,204][WDM] Get LATEST chromedriver version for google-chrome
+[INFO][2026-03-29 19:08:31,519][WDM] Driver [C:\Users\Liliya\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+[INFO][2026-03-29 19:08:31,519][seleniumwire.storage] Using default request storage
+[INFO][2026-03-29 19:08:31,536][seleniumwire.backend] Created proxy listening on 127.0.0.1:60313
+[INFO][2026-03-29 19:08:32,802][pages.main_page] Открываю главную страницу
+[INFO][2026-03-29 19:08:32,928][seleniumwire.handler] Capturing request: https://accounts.google.com/ListAccounts?gpsia=1&source=ChromiumBrowser&json=standard&laf=b64bin
+[INFO][2026-03-29 19:08:33,049][seleniumwire.handler] Capturing response: https://accounts.google.com/ListAccounts?gpsia=1&source=ChromiumBrowser&json=standard&laf=b64bin 200 OK
+[INFO][2026-03-29 19:08:37,233][seleniumwire.handler] Capturing request: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments
+[INFO][2026-03-29 19:08:37,397][pages.main_page] Навожу курсор на первую пиццу
+[INFO][2026-03-29 19:08:37,542][seleniumwire.handler] Capturing response: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments 200 OK
+[INFO][2026-03-29 19:08:37,854][pages.main_page] Добавляю активную пиццу в корзину
+[INFO][2026-03-29 19:08:38,533][seleniumwire.handler] Capturing request: https://pizzeria.skillbox.cc/?wc-ajax=add_to_cart
+[INFO][2026-03-29 19:08:38,761][seleniumwire.handler] Capturing response: https://pizzeria.skillbox.cc/?wc-ajax=add_to_cart 200 OK
+[INFO][2026-03-29 19:08:39,104][pages.main_page] Перехожу в корзину
+[INFO][2026-03-29 19:08:40,850][pages.main_page] Товары в корзине: True

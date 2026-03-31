@@ -1,0 +1,31 @@
+[INFO][2026-03-29 19:00:41,660][WDM] ====== WebDriver manager ======
+[INFO][2026-03-29 19:00:44,740][WDM] Get LATEST chromedriver version for google-chrome
+[INFO][2026-03-29 19:00:45,290][WDM] Get LATEST chromedriver version for google-chrome
+[INFO][2026-03-29 19:00:45,616][WDM] Driver [C:\Users\Liliya\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+[INFO][2026-03-29 19:00:45,616][seleniumwire.storage] Using default request storage
+[INFO][2026-03-29 19:00:45,631][seleniumwire.backend] Created proxy listening on 127.0.0.1:51542
+[INFO][2026-03-29 19:00:46,896][seleniumwire.handler] Capturing request: https://accounts.google.com/ListAccounts?gpsia=1&source=ChromiumBrowser&json=standard&laf=b64bin
+[INFO][2026-03-29 19:00:47,038][seleniumwire.handler] Capturing response: https://accounts.google.com/ListAccounts?gpsia=1&source=ChromiumBrowser&json=standard&laf=b64bin 200 OK
+[INFO][2026-03-29 19:00:48,830][pages.base_page] Переход на страницу 'Мой аккаунт'
+[INFO][2026-03-29 19:00:53,602][seleniumwire.handler] Capturing request: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments
+[INFO][2026-03-29 19:00:53,845][seleniumwire.handler] Capturing response: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments 200 OK
+[INFO][2026-03-29 19:00:55,627][pages.auth_page] Начинаю процесс авторизации
+[INFO][2026-03-29 19:00:55,684][pages.auth_page] Ввожу имя пользователя: testuser2123
+[INFO][2026-03-29 19:00:56,109][pages.auth_page] Ввожу пароль
+[INFO][2026-03-29 19:00:56,423][pages.auth_page] Нажимаю кнопку 'Войти'
+[INFO][2026-03-29 19:00:56,836][seleniumwire.handler] Capturing request: https://pizzeria.skillbox.cc/my-account/
+[INFO][2026-03-29 19:00:57,013][seleniumwire.handler] Capturing request: https://optimizationguide-pa.googleapis.com/v1:GetModels?key=AIzaSyA2KlwBX3mkFo30om9LUFYQhpqLoa_BNhE
+[INFO][2026-03-29 19:00:57,091][seleniumwire.handler] Capturing response: https://pizzeria.skillbox.cc/my-account/ 302 Found
+[INFO][2026-03-29 19:00:57,184][seleniumwire.handler] Capturing response: https://optimizationguide-pa.googleapis.com/v1:GetModels?key=AIzaSyA2KlwBX3mkFo30om9LUFYQhpqLoa_BNhE 200 OK
+[INFO][2026-03-29 19:00:57,530][pages.main_page] Перехожу в бонусную программу
+[INFO][2026-03-29 19:00:58,339][pages.bonus_page] Ввожу имя для бонусной программы: Елена
+[INFO][2026-03-29 19:00:58,904][pages.bonus_page] Ввожу номер телефона для бонусной программы: +7900123456
+[INFO][2026-03-29 19:00:59,446][pages.bonus_page] Отправляю форму бонусной программы
+[INFO][2026-03-29 19:00:59,949][pages.bonus_page] Проверяю успешное оформление бонусной карты
+[INFO][2026-03-29 19:01:03,475][seleniumwire.handler] Capturing request: https://android.clients.google.com/checkin
+[INFO][2026-03-29 19:01:03,741][seleniumwire.handler] Capturing response: https://android.clients.google.com/checkin 200 OK
+[INFO][2026-03-29 19:01:03,851][seleniumwire.handler] Capturing request: https://android.clients.google.com/c2dm/register3
+[INFO][2026-03-29 19:01:04,198][seleniumwire.handler] Capturing response: https://android.clients.google.com/c2dm/register3 429 unknown
+[INFO][2026-03-29 19:01:04,275][seleniumwire.handler] Capturing request: https://android.clients.google.com/c2dm/register3
+[INFO][2026-03-29 19:01:05,278][seleniumwire.handler] Capturing response: https://android.clients.google.com/c2dm/register3 200 OK
+[INFO][2026-03-29 19:01:05,324][seleniumwire.handler] Capturing request: https://android.clients.google.com/c2dm/register3

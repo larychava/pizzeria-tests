@@ -1,0 +1,28 @@
+[INFO][2026-03-29 19:08:43,372][WDM] ====== WebDriver manager ======
+[INFO][2026-03-29 19:08:46,179][WDM] Get LATEST chromedriver version for google-chrome
+[INFO][2026-03-29 19:08:46,604][WDM] Get LATEST chromedriver version for google-chrome
+[INFO][2026-03-29 19:08:46,858][WDM] Driver [C:\Users\Liliya\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+[INFO][2026-03-29 19:08:46,861][seleniumwire.storage] Using default request storage
+[INFO][2026-03-29 19:08:46,872][seleniumwire.backend] Created proxy listening on 127.0.0.1:50673
+[INFO][2026-03-29 19:08:48,087][pages.main_page] Открываю главную страницу
+[INFO][2026-03-29 19:08:48,190][seleniumwire.handler] Capturing request: https://accounts.google.com/ListAccounts?gpsia=1&source=ChromiumBrowser&json=standard&laf=b64bin
+[INFO][2026-03-29 19:08:48,637][seleniumwire.handler] Capturing response: https://accounts.google.com/ListAccounts?gpsia=1&source=ChromiumBrowser&json=standard&laf=b64bin 200 OK
+[INFO][2026-03-29 19:08:52,379][seleniumwire.handler] Capturing request: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments
+[INFO][2026-03-29 19:08:52,425][pages.main_page] Навожу курсор на первую пиццу
+[INFO][2026-03-29 19:08:52,708][seleniumwire.handler] Capturing response: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments 200 OK
+[INFO][2026-03-29 19:08:52,805][pages.main_page] Добавляю активную пиццу в корзину
+[INFO][2026-03-29 19:08:53,430][seleniumwire.handler] Capturing request: https://pizzeria.skillbox.cc/?wc-ajax=add_to_cart
+[INFO][2026-03-29 19:08:53,684][seleniumwire.handler] Capturing response: https://pizzeria.skillbox.cc/?wc-ajax=add_to_cart 200 OK
+[INFO][2026-03-29 19:08:54,040][pages.main_page] Навожу курсор на вторую пиццу
+[INFO][2026-03-29 19:08:54,414][pages.main_page] Добавляю вторую пиццу в корзину
+[INFO][2026-03-29 19:08:54,926][seleniumwire.handler] Capturing request: https://pizzeria.skillbox.cc/?wc-ajax=add_to_cart
+[INFO][2026-03-29 19:08:55,129][seleniumwire.handler] Capturing response: https://pizzeria.skillbox.cc/?wc-ajax=add_to_cart 200 OK
+[INFO][2026-03-29 19:08:55,504][pages.main_page] Перехожу в корзину
+[INFO][2026-03-29 19:08:55,679][seleniumwire.handler] Capturing request: https://android.clients.google.com/checkin
+[INFO][2026-03-29 19:08:55,899][seleniumwire.handler] Capturing response: https://android.clients.google.com/checkin 200 OK
+[INFO][2026-03-29 19:08:56,007][seleniumwire.handler] Capturing request: https://android.clients.google.com/c2dm/register3
+[INFO][2026-03-29 19:08:56,152][seleniumwire.handler] Capturing response: https://android.clients.google.com/c2dm/register3 301 Moved Permanently
+[INFO][2026-03-29 19:08:56,282][seleniumwire.handler] Capturing request: https://android.clients.google.com/c2dm/register3
+[INFO][2026-03-29 19:08:56,417][seleniumwire.handler] Capturing request: https://android.clients.google.com/c2dm/register3
+[INFO][2026-03-29 19:08:56,529][seleniumwire.handler] Capturing response: https://android.clients.google.com/c2dm/register3 200 OK
+[INFO][2026-03-29 19:08:57,497][pages.main_page] Товары в корзине: ['Пицца "4 в 1"', 'Пицца "Как у бабушки"']

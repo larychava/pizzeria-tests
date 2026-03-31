@@ -1,0 +1,1 @@
+Capturing request: https://pizzeria.skillbox.cc/?wc-ajax=update_order_review

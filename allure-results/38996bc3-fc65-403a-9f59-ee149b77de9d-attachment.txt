@@ -1,0 +1,1 @@
+Capturing response: https://android.clients.google.com/checkin 200 OK

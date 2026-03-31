@@ -1,0 +1,45 @@
+[INFO][2026-03-29 19:07:10,547][WDM] ====== WebDriver manager ======
+[INFO][2026-03-29 19:07:13,254][WDM] Get LATEST chromedriver version for google-chrome
+[INFO][2026-03-29 19:07:13,563][WDM] Get LATEST chromedriver version for google-chrome
+[INFO][2026-03-29 19:07:13,846][WDM] Driver [C:\Users\Liliya\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+[INFO][2026-03-29 19:07:13,849][seleniumwire.storage] Using default request storage
+[INFO][2026-03-29 19:07:13,862][seleniumwire.backend] Created proxy listening on 127.0.0.1:64139
+[INFO][2026-03-29 19:07:15,193][seleniumwire.handler] Capturing request: https://accounts.google.com/ListAccounts?gpsia=1&source=ChromiumBrowser&json=standard&laf=b64bin
+[INFO][2026-03-29 19:07:15,298][seleniumwire.handler] Capturing response: https://accounts.google.com/ListAccounts?gpsia=1&source=ChromiumBrowser&json=standard&laf=b64bin 200 OK
+[INFO][2026-03-29 19:07:18,750][seleniumwire.handler] Capturing request: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments
+[INFO][2026-03-29 19:07:18,963][pages.base_page] Переход на страницу 'Мой аккаунт'
+[INFO][2026-03-29 19:07:19,039][seleniumwire.handler] Capturing response: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments 200 OK
+[INFO][2026-03-29 19:07:20,618][pages.auth_page] Начинаю процесс авторизации
+[INFO][2026-03-29 19:07:20,627][pages.auth_page] Ввожу имя пользователя: testuser2123
+[INFO][2026-03-29 19:07:21,270][pages.auth_page] Ввожу пароль
+[INFO][2026-03-29 19:07:21,729][pages.auth_page] Нажимаю кнопку 'Войти'
+[INFO][2026-03-29 19:07:22,173][seleniumwire.handler] Capturing request: https://pizzeria.skillbox.cc/my-account/
+[INFO][2026-03-29 19:07:22,390][seleniumwire.handler] Capturing response: https://pizzeria.skillbox.cc/my-account/ 302 Found
+[INFO][2026-03-29 19:07:22,857][seleniumwire.handler] Capturing request: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments
+[INFO][2026-03-29 19:07:22,934][seleniumwire.handler] Capturing request: https://android.clients.google.com/checkin
+[INFO][2026-03-29 19:07:23,133][seleniumwire.handler] Capturing response: https://android.clients.google.com/checkin 200 OK
+[INFO][2026-03-29 19:07:23,197][seleniumwire.handler] Capturing response: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments 200 OK
+[INFO][2026-03-29 19:07:23,221][seleniumwire.handler] Capturing request: https://android.clients.google.com/c2dm/register3
+[INFO][2026-03-29 19:07:23,510][seleniumwire.handler] Capturing response: https://android.clients.google.com/c2dm/register3 301 Moved Permanently
+[INFO][2026-03-29 19:07:23,718][seleniumwire.handler] Capturing request: https://android.clients.google.com/c2dm/register3
+[INFO][2026-03-29 19:07:23,740][seleniumwire.handler] Capturing request: https://android.clients.google.com/c2dm/register3
+[INFO][2026-03-29 19:07:24,929][seleniumwire.handler] Capturing request: https://optimizationguide-pa.googleapis.com/v1:GetModels?key=AIzaSyA2KlwBX3mkFo30om9LUFYQhpqLoa_BNhE
+[INFO][2026-03-29 19:07:25,014][seleniumwire.handler] Capturing response: https://optimizationguide-pa.googleapis.com/v1:GetModels?key=AIzaSyA2KlwBX3mkFo30om9LUFYQhpqLoa_BNhE 200 OK
+[INFO][2026-03-29 19:07:25,542][pages.products_page] Добавляю товар в корзину
+[INFO][2026-03-29 19:07:25,691][seleniumwire.handler] Capturing response: https://android.clients.google.com/c2dm/register3 200 OK
+[INFO][2026-03-29 19:07:25,775][seleniumwire.handler] Capturing response: https://android.clients.google.com/c2dm/register3 200 OK
+[INFO][2026-03-29 19:07:25,965][pages.products_page] Перехожу в корзину
+[INFO][2026-03-29 19:07:26,027][seleniumwire.handler] Capturing request: https://pizzeria.skillbox.cc/product/%d0%bf%d0%b8%d1%86%d1%86%d0%b0-4-%d0%b2-1/
+[INFO][2026-03-29 19:07:26,359][seleniumwire.handler] Capturing response: https://pizzeria.skillbox.cc/product/%d0%bf%d0%b8%d1%86%d1%86%d0%b0-4-%d0%b2-1/ 200 OK
+[INFO][2026-03-29 19:07:26,471][seleniumwire.handler] Capturing request: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments
+[INFO][2026-03-29 19:07:26,668][seleniumwire.handler] Capturing response: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments 200 OK
+[INFO][2026-03-29 19:07:28,198][pages.cart_page] Перехожу на страницу 'Оформление заказа'
+[INFO][2026-03-29 19:07:30,056][seleniumwire.handler] Capturing request: https://pizzeria.skillbox.cc/?wc-ajax=update_order_review
+[INFO][2026-03-29 19:07:30,329][pages.checkout_page] Итоговая сумма: 1174,50₽
+[INFO][2026-03-29 19:07:30,336][pages.checkout_page] Применяю купон: GIVEMEHALYAVA
+[INFO][2026-03-29 19:07:30,385][seleniumwire.handler] Capturing response: https://pizzeria.skillbox.cc/?wc-ajax=update_order_review 200 OK
+[INFO][2026-03-29 19:07:30,392][pages.checkout_page] Открываю поле для ввода купона
+[INFO][2026-03-29 19:07:32,706][seleniumwire.handler] Capturing request: https://pizzeria.skillbox.cc/?wc-ajax=apply_coupon
+[INFO][2026-03-29 19:07:32,930][seleniumwire.handler] Capturing response: https://pizzeria.skillbox.cc/?wc-ajax=apply_coupon 500 OK
+[INFO][2026-03-29 19:07:34,825][pages.checkout_page] Итоговая сумма: 1174,50₽
+[INFO][2026-03-29 19:07:34,882][pages.checkout_page] Количество применённых купонов: 1

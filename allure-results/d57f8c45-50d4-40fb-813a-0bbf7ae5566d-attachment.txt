@@ -1,0 +1,1 @@
+Capturing response: https://android.clients.google.com/c2dm/register3 200 OK

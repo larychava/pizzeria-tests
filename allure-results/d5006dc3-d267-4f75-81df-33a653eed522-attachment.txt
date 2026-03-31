@@ -1,0 +1,914 @@
+[32mINFO    [0m WDM:logger.py:11 ====== WebDriver manager ======
+[32mINFO    [0m WDM:logger.py:11 Get LATEST chromedriver version for google-chrome
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): googlechromelabs.github.io:443
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 https://googlechromelabs.github.io:443 "GET /chrome-for-testing/latest-patch-versions-per-build.json HTTP/1.1" 200 15918
+[32mINFO    [0m WDM:logger.py:11 Get LATEST chromedriver version for google-chrome
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:1049 Starting new HTTPS connection (1): googlechromelabs.github.io:443
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 https://googlechromelabs.github.io:443 "GET /chrome-for-testing/latest-patch-versions-per-build.json HTTP/1.1" 200 15918
+[32mINFO    [0m WDM:logger.py:11 Driver [C:\Users\Liliya\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+[32mINFO    [0m seleniumwire.storage:storage.py:38 Using default request storage
+[32mINFO    [0m seleniumwire.backend:backend.py:31 Created proxy listening on 127.0.0.1:50472
+[35mDEBUG   [0m selenium.webdriver.common.driver_finder:driver_finder.py:60 Skipping Selenium Manager; path to chrome driver specified in Service class: C:\Users\Liliya\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe
+[35mDEBUG   [0m selenium.webdriver.common.service:service.py:232 Started executable: `C:\Users\Liliya\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe` in a child process with pid: 5164 using 0 to output -3
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'proxy': {'proxyType': 'manual', 'httpProxy': '127.0.0.1:50472', 'sslProxy': '127.0.0.1:50472'}, 'acceptInsecureCerts': True, 'goog:chromeOptions': {'extensions': [], 'args': ['--ignore-certificate-errors', '--allow-insecure-localhost', '--allow-running-insecure-content', '--proxy-bypass-list=<-loopback>']}}}}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:241 Starting new HTTP connection (1): localhost:50469
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51045: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51045: request
+  -> Request(GET clients2.google.com:80/time/1/current?cup2key=9:QannK3KEJmA9suzxJ7YJUb4oyt09nK-4n5c6EWcCbnE&cup2hreq=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: http://clients2.google.com/time/1/current?cup2key=9:QannK3KEJmA9suzxJ7YJUb4oyt09nK-4n5c6EWcCbnE&cup2hreq=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51045: Set new server address: clients2.google.com:80
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51045: serverconnect
+  -> ('clients2.google.com', 80)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51482: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51024: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51024: Set new server address: www.google.com:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51482: Set new server address: accounts.google.com:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51024: serverconnect
+  -> ('www.google.com', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51482: serverconnect
+  -> ('accounts.google.com', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51024: Establish TLS with server
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51482: Establish TLS with server
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51045: response
+  -> Response(200, application/json; charset=utf-8, 107b)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51045: serverdisconnect
+  -> ('clients2.google.com', 80)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:61752: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53613: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:61752: Set new server address: accounts.google.com:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53613: Set new server address: www.google.com:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:61752: serverconnect
+  -> ('accounts.google.com', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53613: serverconnect
+  -> ('www.google.com', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:61752: Establish TLS with server
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53613: Establish TLS with server
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51482: ALPN selected by server: http/1.1
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51482: Establish TLS with client
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51024: ALPN selected by server: http/1.1
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51024: Establish TLS with client
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51482: ALPN for client: b'http/1.1'
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51024: ALPN for client: b'http/1.1'
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51482: Failed to send error response to client: ClientHandshakeException('Cannot establish TLS with client (sni: accounts.google.com): TlsException("SSL handshake error: SysCallError(10053, \'WSAECONNABORTED\')")')
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51482: serverdisconnect
+  -> ('accounts.google.com', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51024: Failed to send error response to client: ClientHandshakeException('Cannot establish TLS with client (sni: www.google.com): TlsException("SSL handshake error: SysCallError(10053, \'WSAECONNABORTED\')")')
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51024: serverdisconnect
+  -> ('www.google.com', 443)
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":true,"browserName":"chrome","browserVersion":"146.0.7680.165","chrome":{"chromedriverVersion":"146.0.7680.165 (4b989da09e15a7dc0de0785cb5ff232aadae3f0f-refs/branch-heads/7680@{#2932})","userDataDir":"C:\\Users\\Liliya\\AppData\\Local\\Temp\\scoped_dir5164_122737927"},"fedcm:accounts":true,"goog:chromeOptions":{"debuggerAddress":"localhost:50475"},"goog:processID":12556,"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{"httpProxy":"127.0.0.1:50472","proxyType":"manual","sslProxy":"127.0.0.1:50472"},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"c8db65ebd4911c42688e6bffcce30859"}} | headers=HTTPHeaderDict({'Content-Length': '984', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/window/maximize {}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:61752: ALPN selected by server: http/1.1
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:61752: Establish TLS with client
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:61752: ALPN for client: b'http/1.1'
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/window/maximize HTTP/1.1" 200 0
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53613: ALPN selected by server: http/1.1
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":{"height":832,"width":1552,"x":-7,"y":-7}} | headers=HTTPHeaderDict({'Content-Length': '51', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53613: Establish TLS with client
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53613: ALPN for client: b'http/1.1'
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/url {'url': 'https://pizzeria.skillbox.cc/product/пицца-4-в-1/'}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: Set new server address: pizzeria.skillbox.cc:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: serverconnect
+  -> ('pizzeria.skillbox.cc', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: Establish TLS with server
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: Set new server address: pizzeria.skillbox.cc:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: serverconnect
+  -> ('pizzeria.skillbox.cc', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:61752: request
+  -> Request(POST /ListAccounts?gpsia=1&source=ChromiumBrowser&json=standard&laf=b64bin)
+[32mINFO    [0m seleniumwire.handler:handler.py:65 Capturing request: https://accounts.google.com/ListAccounts?gpsia=1&source=ChromiumBrowser&json=standard&laf=b64bin
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: Establish TLS with server
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53613: request
+  -> Request(GET /async/folae?async=_fmt:pb&client_locale=ru)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://www.google.com/async/folae?async=_fmt:pb&client_locale=ru
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53613: response
+  -> Response(200, application/x-protobuffer, 186b)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:61752: response
+  -> Response(200, no content)
+[32mINFO    [0m seleniumwire.handler:handler.py:128 Capturing response: https://accounts.google.com/ListAccounts?gpsia=1&source=ChromiumBrowser&json=standard&laf=b64bin 200 OK
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: ALPN selected by server: http/1.1
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: Establish TLS with client
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: ALPN selected by server: http/1.1
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: Establish TLS with client
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: ALPN for client: b'http/1.1'
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: ALPN for client: b'http/1.1'
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: request
+  -> Request(GET /product/%D0%BF%D0%B8%D1%86%D1%86%D0%B0-4-%D0%B2-1/)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/product/%D0%BF%D0%B8%D1%86%D1%86%D0%B0-4-%D0%B2-1/
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: response
+  -> Response(200, text/html; charset=UTF-8, 59.74k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:61675: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: Set new server address: pizzeria.skillbox.cc:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: serverconnect
+  -> ('pizzeria.skillbox.cc', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: Establish TLS with server
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: Set new server address: pizzeria.skillbox.cc:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: Set new server address: pizzeria.skillbox.cc:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: Set new server address: pizzeria.skillbox.cc:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:61675: Set new server address: fonts.googleapis.com:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: serverconnect
+  -> ('pizzeria.skillbox.cc', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: serverconnect
+  -> ('pizzeria.skillbox.cc', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: serverconnect
+  -> ('pizzeria.skillbox.cc', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: request
+  -> Request(GET /wp-includes/css/dist/block-library/theme.min.css?ver=5.5.7)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/css/dist/block-library/theme.min.css?ver=5.5.7
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:61675: serverconnect
+  -> ('fonts.googleapis.com', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: Establish TLS with server
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: Establish TLS with server
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: Establish TLS with server
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51045: clientdisconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:61675: Establish TLS with server
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: request
+  -> Request(GET /wp-includes/css/dist/block-library/style.min.css?ver=5.5.7)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/css/dist/block-library/style.min.css?ver=5.5.7
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51482: clientdisconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51024: clientdisconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: response
+  -> Response(200, text/css, 2.17k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: request
+  -> Request(GET /wp-content/plugins/woocommerce/packages/woocommerce-blocks/build/vendors-style.css?ver=3.1.0)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/packages/woocommerce-blocks/build/vendors-style.css?ver=3.1.0
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: ALPN selected by server: http/1.1
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: Establish TLS with client
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: ALPN for client: b'http/1.1'
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:61675: ALPN selected by server: http/1.1
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:61675: Establish TLS with client
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: response
+  -> Response(200, text/css, 52.64k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: ALPN selected by server: http/1.1
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: ALPN selected by server: http/1.1
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: ALPN selected by server: http/1.1
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: Establish TLS with client
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: Establish TLS with client
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: Establish TLS with client
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: ALPN for client: b'http/1.1'
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: ALPN for client: b'http/1.1'
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: ALPN for client: b'http/1.1'
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:61675: ALPN for client: b'http/1.1'
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: response
+  -> Response(200, text/css, 2.9k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/css/photoswipe/photoswipe.min.css?ver=4.5.3)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: request
+  -> Request(GET /wp-content/plugins/woocommerce/packages/woocommerce-blocks/build/style.css?ver=3.1.0)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/packages/woocommerce-blocks/build/style.css?ver=3.1.0
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/css/photoswipe/photoswipe.min.css?ver=4.5.3
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/css/photoswipe/default-skin/default-skin.min.css?ver=4.5.3)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/css/photoswipe/default-skin/default-skin.min.css?ver=4.5.3
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, text/css, 3.07k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: request
+  -> Request(GET /wp-content/themes/accesspress-store/css/font-awesome.min.css?ver=5.5.7)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=4.5.3)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=4.5.3
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/css/font-awesome.min.css?ver=5.5.7
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=4.5.3)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=4.5.3
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: response
+  -> Response(200, text/css, 7.7k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:61675: request
+  -> Request(GET /css?family=Open+Sans%3A400%2C600%2C700%2C300%7COswald%3A400%2C700%2C300%7CDosis%3A400%2C300%2C500%2C600%2C700%7CLato%3A300%2C400%2C700%2C900&ver=5.5.7)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(GET /wp-content/themes/accesspress-store/css/animate.css?ver=5.5.7)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/css/animate.css?ver=5.5.7
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://fonts.googleapis.com/css?family=Open+Sans%3A400%2C600%2C700%2C300%7COswald%3A400%2C700%2C300%7CDosis%3A400%2C300%2C500%2C600%2C700%7CLato%3A300%2C400%2C700%2C900&ver=5.5.7
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: request
+  -> Request(GET /wp-content/themes/accesspress-store/css/slick.css?ver=5.5.7)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/css/slick.css?ver=5.5.7
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: response
+  -> Response(200, text/css, 30.27k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: response
+  -> Response(200, text/css, 61.05k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: response
+  -> Response(200, text/css, 17.23k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, text/css, 55.76k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: response
+  -> Response(200, text/css, 151.64k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: response
+  -> Response(200, text/css, 1.9k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: request
+  -> Request(GET /wp-content/themes/accesspress-store/css/ticker-style.css?ver=5.5.7)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/css/ticker-style.css?ver=5.5.7
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: request
+  -> Request(GET /wp-content/themes/accesspress-store/css/keyboard.css?ver=5.5.7)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/css/keyboard.css?ver=5.5.7
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: request
+  -> Request(GET /wp-content/themes/accesspress-store/style.css?ver=5.5.7)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/style.css?ver=5.5.7
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(GET /wp-content/themes/accesspress-store/css/responsive.css?ver=5.5.7)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:61675: response
+  -> Response(200, text/css; charset=utf-8, 2.19k)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/css/responsive.css?ver=5.5.7
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: request
+  -> Request(GET /wp-includes/js/jquery/jquery.js?ver=1.12.4-wp)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/js/jquery/jquery.js?ver=1.12.4-wp
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:56911: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: response
+  -> Response(200, text/css, 3k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:56911: Set new server address: fonts.gstatic.com:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: response
+  -> Response(200, text/css, 14.15k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, text/css, 52.73k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(GET /wp-content/uploads/2021/10/1404945-e1634803362836.png)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/1404945-e1634803362836.png
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.70)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.70
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:56911: serverconnect
+  -> ('fonts.gstatic.com', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:56911: Establish TLS with server
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: response
+  -> Response(200, text/css, 168.93k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, image/png, 3.32k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: response
+  -> Response(200, application/javascript, 94.6k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: response
+  -> Response(200, application/javascript, 9.34k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=4.5.3)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=4.5.3
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:56911: ALPN selected by server: http/1.1
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:56911: Establish TLS with client
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/flexslider/jquery.flexslider.min.js?ver=2.7.2)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/flexslider/jquery.flexslider.min.js?ver=2.7.2
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, application/javascript, 2.97k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:56911: ALPN for client: b'http/1.1'
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/frontend/single-product.min.js?ver=4.5.3)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/frontend/single-product.min.js?ver=4.5.3
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/zoom/jquery.zoom.min.js?ver=1.7.21)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/zoom/jquery.zoom.min.js?ver=1.7.21
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe.min.js?ver=4.1.1)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe-ui-default.min.js?ver=4.1.1)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe.min.js?ver=4.1.1
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe-ui-default.min.js?ver=4.1.1
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(GET /wp-content/themes/accesspress-store/images/drop.png)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/images/drop.png
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: response
+  -> Response(200, application/javascript, 6.2k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: response
+  -> Response(200, application/javascript, 22.32k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: response
+  -> Response(200, application/javascript, 2.6k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: response
+  -> Response(200, application/javascript, 30.8k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: response
+  -> Response(200, application/javascript, 9.65k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, image/png, 2.97k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js?ver=4.5.3)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js?ver=4.5.3
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=4.5.3)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=4.5.3
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: request
+  -> Request(GET /wp-content/themes/accesspress-store/js/slick.js?ver=1.5.0)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/js/slick.js?ver=1.5.0
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(GET /wp-content/themes/accesspress-store/js/wow.min.js?ver=1.1.2)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/js/wow.min.js?ver=1.1.2
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: request
+  -> Request(GET /wp-content/themes/accesspress-store/js/navigation.js?ver=20120206)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/js/navigation.js?ver=20120206
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: response
+  -> Response(200, application/javascript, 2.87k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: response
+  -> Response(200, application/javascript, 1.8k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: response
+  -> Response(200, application/javascript, 2k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: response
+  -> Response(200, application/javascript, 1.08k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, application/javascript, 7.99k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: request
+  -> Request(GET /wp-content/themes/accesspress-store/js/jquery.ticker.js?ver=1.0.0)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/js/jquery.ticker.js?ver=1.0.0
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: request
+  -> Request(GET /wp-content/themes/accesspress-store/js/skip-link-focus-fix.js?ver=20130115)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/js/skip-link-focus-fix.js?ver=20130115
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: response
+  -> Response(200, application/javascript, 68.54k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: request
+  -> Request(GET /wp-content/themes/accesspress-store/js/custom.js?ver=1.0.0)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/js/custom.js?ver=1.0.0
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: request
+  -> Request(GET /wp-includes/js/wp-embed.min.js?ver=5.5.7)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(GET /wp-includes/js/wp-emoji-release.min.js?ver=5.5.7)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/js/wp-emoji-release.min.js?ver=5.5.7
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/js/wp-embed.min.js?ver=5.5.7
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: request
+  -> Request(GET /wp-content/themes/accesspress-store/images/tab1.png)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: response
+  -> Response(200, application/javascript, 751b)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/images/tab1.png
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: response
+  -> Response(200, application/javascript, 15.59k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: response
+  -> Response(200, application/javascript, 4.93k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: request
+  -> Request(GET /wp-content/themes/accesspress-store/images/li.png)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/images/li.png
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-natasha-filippovskaya-4394612-768x1091.jpg)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-natasha-filippovskaya-4394612-768x1091.jpg
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: response
+  -> Response(200, image/png, 1.16k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: response
+  -> Response(200, application/javascript, 1.39k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, application/javascript, 13.9k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-alena-darmel-7322199-300x300.jpg)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-alena-darmel-7322199-300x300.jpg
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: Set new server address: content-autofill.googleapis.com:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: serverconnect
+  -> ('content-autofill.googleapis.com', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: Establish TLS with server
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: response
+  -> Response(200, image/png, 1020b)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-katerina-holmes-5908222-300x300.jpg)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-katerina-holmes-5908222-300x300.jpg
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-cottonbro-4004422-300x300.jpg)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(POST /?wc-ajax=get_refreshed_fragments)
+[32mINFO    [0m seleniumwire.handler:handler.py:65 Capturing request: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-cottonbro-4004422-300x300.jpg
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: response
+  -> Response(200, image/jpeg, 24.33k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: response
+  -> Response(200, image/jpeg, 208.37k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-ella-olsson-3026803-300x300.jpg)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-ella-olsson-3026803-300x300.jpg
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: ALPN selected by server: http/1.1
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: Establish TLS with client
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-geraud-pfeiffer-6607296-300x300.jpg)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-geraud-pfeiffer-6607296-300x300.jpg
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-marta-dzedyshko-2067396-300x300.jpg)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-marta-dzedyshko-2067396-300x300.jpg
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: response
+  -> Response(200, image/jpeg, 27.81k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: response
+  -> Response(200, image/jpeg, 20.6k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: ALPN for client: b'http/1.1'
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, application/json; charset=UTF-8, 472b)
+[32mINFO    [0m seleniumwire.handler:handler.py:128 Capturing response: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments 200 OK
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: response
+  -> Response(200, image/jpeg, 28.6k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-fallon-michael-3551717-300x300.jpg)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-fallon-michael-3551717-300x300.jpg
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-chevanon-photography-312418-300x300.jpg)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-chevanon-photography-312418-300x300.jpg
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: response
+  -> Response(200, image/jpeg, 19.65k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-natasha-filippovskaya-4394612-scaled.jpg)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-natasha-filippovskaya-4394612-scaled.jpg
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: response
+  -> Response(200, image/jpeg, 17.44k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: request
+  -> Request(GET /v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmoh-kw3LfFL-pcSIAktQKe2d3VGEBIFDR6ji1ASBQ2kPvRXIb-_azmNRTC1?alt=proto)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmoh-kw3LfFL-pcSIAktQKe2d3VGEBIFDR6ji1ASBQ2kPvRXIb-_azmNRTC1?alt=proto
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=4.5.3)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=4.5.3
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: request
+  -> Request(GET /wp-content/themes/accesspress-store/fonts/fontawesome-webfont.woff2?v=4.7.0)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/fonts/fontawesome-webfont.woff2?v=4.7.0
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: response
+  -> Response(200, image/jpeg, 11.33k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: response
+  -> Response(200, image/jpeg, 17.28k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: response
+  -> Response(200, text/plain, 61b)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:52972: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: response
+  -> Response(200, text/css, 6.6k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:52972: Set new server address: content-autofill.googleapis.com:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:52972: serverconnect
+  -> ('content-autofill.googleapis.com', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:52972: Establish TLS with server
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: response
+  -> Response(200, font/woff2, 75.35k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: request
+  -> Request(GET /v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmoh-kw3LfFL-pcSIAktQKe2d3VGEBIFDR6ji1ASBQ2kPvRXIb-_azmNRTC1?alt=proto)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmoh-kw3LfFL-pcSIAktQKe2d3VGEBIFDR6ji1ASBQ2kPvRXIb-_azmNRTC1?alt=proto
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: response
+  -> Response(200, text/plain, 61b)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, image/jpeg, 830.09k)
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/url HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[32mINFO    [0m pages.products_page:products_page.py:42 Добавляю товар в корзину
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element {'using': 'css selector', 'value': 'button.single_add_to_cart_button'}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:52972: ALPN selected by server: http/1.1
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:52972: Establish TLS with client
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(GET /favicon.ico)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/favicon.ico
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:52972: ALPN for client: b'http/1.1'
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.01842833850145549F1C308DCE3D9573.d.01938745DCD922C116F42BF295A318E4.e.31"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){/*\n\n Copyright The Closure Library Authors.\n ...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.01842833850145549F1C308DCE3D9573.d.01938745DCD922C116F42BF295A318E4.e.31'}]}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/execute/sync HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 GET http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.01938745DCD922C116F42BF295A318E4.e.31/enabled {}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(404, text/html, 555b)
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "GET /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.01938745DCD922C116F42BF295A318E4.e.31/enabled HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m pages.products_page:products_page.py:46 Кнопка 'Добавить в корзину' кликабельна, нажимаю
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.01938745DCD922C116F42BF295A318E4.e.31/click {}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(POST /product/%d0%bf%d0%b8%d1%86%d1%86%d0%b0-4-%d0%b2-1/)
+[32mINFO    [0m seleniumwire.handler:handler.py:65 Capturing request: https://pizzeria.skillbox.cc/product/%d0%bf%d0%b8%d1%86%d1%86%d0%b0-4-%d0%b2-1/
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, text/html; charset=UTF-8, 59.93k)
+[32mINFO    [0m seleniumwire.handler:handler.py:128 Capturing response: https://pizzeria.skillbox.cc/product/%d0%bf%d0%b8%d1%86%d1%86%d0%b0-4-%d0%b2-1/ 200 OK
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.01938745DCD922C116F42BF295A318E4.e.31/click HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[32mINFO    [0m pages.products_page:products_page.py:50 Перехожу в корзину
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element {'using': 'css selector', 'value': 'li#menu-item-29 a'}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(POST /?wc-ajax=get_refreshed_fragments)
+[32mINFO    [0m seleniumwire.handler:handler.py:65 Capturing request: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-daria-shevtsova-1260968-300x300.jpg)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-daria-shevtsova-1260968-300x300.jpg
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: response
+  -> Response(200, font/woff, 13.84k)
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.01842833850145549F1C308DCE3D9573.d.B1D8EB35FA525A6D6DE0EB30EE36AF24.e.59"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.B1D8EB35FA525A6D6DE0EB30EE36AF24.e.59/click {}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, application/json; charset=UTF-8, 2.46k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: response
+  -> Response(200, image/jpeg, 33.22k)
+[32mINFO    [0m seleniumwire.handler:handler.py:128 Capturing response: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments 200 OK
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:50934: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(GET /cart/)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/cart/
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, text/html; charset=UTF-8, 96.25k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: request
+  -> Request(GET /wp-includes/js/zxcvbn-async.min.js?ver=1.0)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/frontend/address-i18n.min.js?ver=4.5.3)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/frontend/address-i18n.min.js?ver=4.5.3
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/frontend/country-select.min.js?ver=4.5.3)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/css/select2.css?ver=4.5.3)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/css/select2.css?ver=4.5.3
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/frontend/country-select.min.js?ver=4.5.3
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: response
+  -> Response(200, application/javascript, 351b)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: response
+  -> Response(200, application/javascript, 2.59k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/frontend/cart.min.js?ver=4.5.3)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/frontend/cart.min.js?ver=4.5.3
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: response
+  -> Response(200, application/javascript, 3.21k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, text/css, 14.7k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: response
+  -> Response(200, application/javascript, 7.53k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: request
+  -> Request(GET /wp-admin/js/password-strength-meter.min.js?ver=5.5.7)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-admin/js/password-strength-meter.min.js?ver=5.5.7
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(GET /wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=7.4.4)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=7.4.4
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/selectWoo/selectWoo.full.min.js?ver=1.0.6)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/selectWoo/selectWoo.full.min.js?ver=1.0.6
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: request
+  -> Request(GET /wp-includes/js/dist/i18n.min.js?ver=4ab02c8fd541b8cfb8952fe260d21f16)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/js/dist/i18n.min.js?ver=4ab02c8fd541b8cfb8952fe260d21f16
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/frontend/password-strength-meter.min.js?ver=4.5.3)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/frontend/password-strength-meter.min.js?ver=4.5.3
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-natasha-filippovskaya-4394612-300x300.jpg)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-natasha-filippovskaya-4394612-300x300.jpg
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:54163: response
+  -> Response(200, application/javascript, 1.09k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51685: response
+  -> Response(200, application/javascript, 9.33k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:49377: response
+  -> Response(200, application/javascript, 1.99k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: response
+  -> Response(200, image/jpeg, 31.54k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, application/javascript, 96.98k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: response
+  -> Response(200, application/javascript, 75.37k)
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.B1D8EB35FA525A6D6DE0EB30EE36AF24.e.59/click HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[32mINFO    [0m pages.cart_page:cart_page.py:102 Перехожу на страницу 'Оформление заказа'
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element {'using': 'xpath', 'value': "//a[normalize-space()='Оформление заказа']"}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: request
+  -> Request(GET /v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmoho0fyr2S5lnASIAmP10P-tLUmkBIFDSbAAW0SBQ3Hml6JIVp97CaEdjza?alt=proto)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmoho0fyr2S5lnASIAmP10P-tLUmkBIFDSbAAW0SBQ3Hml6JIVp97CaEdjza?alt=proto
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: request
+  -> Request(GET /wp-includes/js/zxcvbn.min.js)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/js/zxcvbn.min.js
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.01842833850145549F1C308DCE3D9573.d.30B5FD19F09B07AE15DB5D94A4D7BBCA.e.84"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){/*\n\n Copyright The Closure Library Authors.\n ...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.01842833850145549F1C308DCE3D9573.d.30B5FD19F09B07AE15DB5D94A4D7BBCA.e.84'}]}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/execute/sync HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 GET http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.30B5FD19F09B07AE15DB5D94A4D7BBCA.e.84/enabled {}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: response
+  -> Response(200, text/plain, 61b)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:52972: request
+  -> Request(GET /v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmoho0fyr2S5lnASIAmP10P-tLUmkBIFDSbAAW0SBQ3Hml6JIVp97CaEdjza?alt=proto)
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "GET /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.30B5FD19F09B07AE15DB5D94A4D7BBCA.e.84/enabled HTTP/1.1" 200 0
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmoho0fyr2S5lnASIAmP10P-tLUmkBIFDSbAAW0SBQ3Hml6JIVp97CaEdjza?alt=proto
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.30B5FD19F09B07AE15DB5D94A4D7BBCA.e.84/click {}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:52972: response
+  -> Response(200, text/plain, 61b)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(GET /checkout/)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/checkout/
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, text/html; charset=UTF-8, 94.68k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/frontend/checkout.min.js?ver=4.5.3)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/frontend/checkout.min.js?ver=4.5.3
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:50001: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:50001: Set new server address: optimizationguide-pa.googleapis.com:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, application/javascript, 13.81k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:50001: serverconnect
+  -> ('optimizationguide-pa.googleapis.com', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:50001: Establish TLS with server
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.30B5FD19F09B07AE15DB5D94A4D7BBCA.e.84/click HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:52972: request
+  -> Request(GET /v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmoh0ddr4f4gUrQSIAk8MmIZjhtrDRIFDeeNQA4SBQ3OQUx6IVfQ0WVXC2p6EhkJl3ixmkKwwTQSBQ3Hml6JITKWA1K5BoJX?alt=proto)
+[32mINFO    [0m pages.base_page:base_page.py:24 Переход на страницу 'Мой аккаунт'
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmoh0ddr4f4gUrQSIAk8MmIZjhtrDRIFDeeNQA4SBQ3OQUx6IVfQ0WVXC2p6EhkJl3ixmkKwwTQSBQ3Hml6JITKWA1K5BoJX?alt=proto
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element {'using': 'xpath', 'value': "//a[normalize-space()='Мой аккаунт']"}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.01842833850145549F1C308DCE3D9573.d.CA1657235CE8ECEBC107FA68C923F178.e.114"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){/*\n\n Copyright The Closure Library Authors.\n ...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.01842833850145549F1C308DCE3D9573.d.CA1657235CE8ECEBC107FA68C923F178.e.114'}]}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:52972: response
+  -> Response(200, text/plain, 72b)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:50001: ALPN selected by server: http/1.1
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:50001: Establish TLS with client
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/execute/sync HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 GET http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.CA1657235CE8ECEBC107FA68C923F178.e.114/enabled {}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: request
+  -> Request(GET /v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmoh0ddr4f4gUrQSIAk8MmIZjhtrDRIFDeeNQA4SBQ3OQUx6IVfQ0WVXC2p6EhkJl3ixmkKwwTQSBQ3Hml6JITKWA1K5BoJX?alt=proto)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmoh0ddr4f4gUrQSIAk8MmIZjhtrDRIFDeeNQA4SBQ3OQUx6IVfQ0WVXC2p6EhkJl3ixmkKwwTQSBQ3Hml6JITKWA1K5BoJX?alt=proto
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "GET /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.CA1657235CE8ECEBC107FA68C923F178.e.114/enabled HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.CA1657235CE8ECEBC107FA68C923F178.e.114/click {}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:50001: ALPN for client: b'http/1.1'
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: response
+  -> Response(200, text/plain, 72b)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:50001: request
+  -> Request(POST /v1:GetModels?key=AIzaSyA2KlwBX3mkFo30om9LUFYQhpqLoa_BNhE)
+[32mINFO    [0m seleniumwire.handler:handler.py:65 Capturing request: https://optimizationguide-pa.googleapis.com/v1:GetModels?key=AIzaSyA2KlwBX3mkFo30om9LUFYQhpqLoa_BNhE
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:50001: response
+  -> Response(200, application/x-protobuf, 2.33k)
+[32mINFO    [0m seleniumwire.handler:handler.py:128 Capturing response: https://optimizationguide-pa.googleapis.com/v1:GetModels?key=AIzaSyA2KlwBX3mkFo30om9LUFYQhpqLoa_BNhE 200 OK
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(GET /my-account/)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/my-account/
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: response
+  -> Response(200, application/javascript, 802.97k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, text/html; charset=UTF-8, 44.84k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: request
+  -> Request(GET /wp-includes/js/zxcvbn.min.js)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/js/zxcvbn.min.js
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.CA1657235CE8ECEBC107FA68C923F178.e.114/click HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: request
+  -> Request(GET /v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmohs9CTOCeKG5oSIAk8MmIZjhtrDRIFDeeNQA4SBQ3OQUx6IdItCBrK4skN?alt=proto)
+[32mINFO    [0m pages.auth_page:auth_page.py:22 Нажимаю кнопку 'Зарегистрироваться'
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmohs9CTOCeKG5oSIAk8MmIZjhtrDRIFDeeNQA4SBQ3OQUx6IdItCBrK4skN?alt=proto
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element {'using': 'xpath', 'value': "//button[normalize-space()='Зарегистрироваться']"}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.01842833850145549F1C308DCE3D9573.d.F5B5D7ACD0F4570427D6644A3DE61842.e.138"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){/*\n\n Copyright The Closure Library Authors.\n ...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.01842833850145549F1C308DCE3D9573.d.F5B5D7ACD0F4570427D6644A3DE61842.e.138'}]}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: response
+  -> Response(200, text/plain, 61b)
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/execute/sync HTTP/1.1" 200 0
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:52972: request
+  -> Request(GET /v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmohs9CTOCeKG5oSIAk8MmIZjhtrDRIFDeeNQA4SBQ3OQUx6IdItCBrK4skN?alt=proto)
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmohs9CTOCeKG5oSIAk8MmIZjhtrDRIFDeeNQA4SBQ3OQUx6IdItCBrK4skN?alt=proto
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 GET http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.F5B5D7ACD0F4570427D6644A3DE61842.e.138/enabled {}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "GET /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.F5B5D7ACD0F4570427D6644A3DE61842.e.138/enabled HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.F5B5D7ACD0F4570427D6644A3DE61842.e.138/click {}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:52972: response
+  -> Response(200, text/plain, 61b)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: request
+  -> Request(GET /register/)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/register/
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: response
+  -> Response(200, text/html; charset=UTF-8, 39.82k)
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.F5B5D7ACD0F4570427D6644A3DE61842.e.138/click HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:52972: request
+  -> Request(GET /v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmohd_OgrD8jwvUSJwl1NBZap8R8HRIFDeeNQA4SBQ2DqFs9EgUNzkFMeiGH8BNgDeD4EQ==?alt=proto)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmohd_OgrD8jwvUSJwl1NBZap8R8HRIFDeeNQA4SBQ2DqFs9EgUNzkFMeiGH8BNgDeD4EQ==?alt=proto
+[32mINFO    [0m pages.registration_page:registration_page.py:62 Начинаю регистрацию нового пользователя
+[32mINFO    [0m pages.registration_page:registration_page.py:27 Ввожу имя пользователя: testuser323
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element {'using': 'css selector', 'value': '[id="reg_username"]'}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.144"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){/*\n\n Copyright The Closure Library Authors.\n ...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.144'}]}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:52972: response
+  -> Response(200, text/plain, 69b)
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/execute/sync HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m pages.registration_page:registration_page.py:31 Поле имени найдено, очищаю и ввожу значение
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.144/clear {}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: request
+  -> Request(GET /v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmohd_OgrD8jwvUSJwl1NBZap8R8HRIFDeeNQA4SBQ2DqFs9EgUNzkFMeiGH8BNgDeD4EQ==?alt=proto)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmohd_OgrD8jwvUSJwl1NBZap8R8HRIFDeeNQA4SBQ2DqFs9EgUNzkFMeiGH8BNgDeD4EQ==?alt=proto
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: response
+  -> Response(200, text/plain, 69b)
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.144/clear HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.144/value {'text': 'testuser323', 'value': ['t', 'e', 's', 't', 'u', 's', 'e', 'r', '3', '2', '3']}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: response
+  -> Response(200, application/javascript, 802.97k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: Failed to send error response to client: ProtocolException('Error in HTTP connection: TcpDisconnect("(10053, \'WSAECONNABORTED\')")')
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: serverdisconnect
+  -> ('pizzeria.skillbox.cc', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: request
+  -> Request(GET /wp-includes/js/zxcvbn.min.js)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/js/zxcvbn.min.js
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.144/value HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[32mINFO    [0m pages.registration_page:registration_page.py:36 Ввожу email: test992@test.com
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element {'using': 'css selector', 'value': '[id="reg_email"]'}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.145"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){/*\n\n Copyright The Closure Library Authors.\n ...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.145'}]}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/execute/sync HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m pages.registration_page:registration_page.py:40 Поле email найдено, очищаю и ввожу значение
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.145/clear {}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.145/clear HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.145/value {'text': 'test992@test.com', 'value': ['t', 'e', 's', 't', '9', '9', '2', '@', 't', 'e', 's', 't', '.', 'c', 'o', 'm']}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.145/value HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[32mINFO    [0m pages.registration_page:registration_page.py:45 Ввожу пароль
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element {'using': 'css selector', 'value': '[id="reg_password"]'}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.146"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){/*\n\n Copyright The Closure Library Authors.\n ...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.146'}]}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/execute/sync HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m pages.registration_page:registration_page.py:49 Поле пароля найдено, очищаю и ввожу значение
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.146/clear {}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.146/clear HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.146/value {'text': 'Qwerty123!', 'value': ['Q', 'w', 'e', 'r', 't', 'y', '1', '2', '3', '!']}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:59063: clientdisconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: response
+  -> Response(200, application/javascript, 802.97k)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: Failed to send error response to client: ProtocolException('Error in HTTP connection: TcpDisconnect("(10053, \'WSAECONNABORTED\')")')
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: serverdisconnect
+  -> ('pizzeria.skillbox.cc', 443)
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.146/value HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[32mINFO    [0m pages.registration_page:registration_page.py:54 Отправляю форму регистрации
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element {'using': 'xpath', 'value': "//button[normalize-space()='Зарегистрироваться' and @type='submit']"}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.152"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){/*\n\n Copyright The Closure Library Authors.\n ...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.152'}]}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/execute/sync HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 GET http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.152/enabled {}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "GET /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.152/enabled HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m pages.registration_page:registration_page.py:58 Кнопка регистрации кликабельна, нажимаю
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.152/click {}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(POST /register/)
+[32mINFO    [0m seleniumwire.handler:handler.py:65 Capturing request: https://pizzeria.skillbox.cc/register/
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(302, no content)
+[32mINFO    [0m seleniumwire.handler:handler.py:128 Capturing response: https://pizzeria.skillbox.cc/register/ 302 Found
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57076: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57076: Set new server address: android.clients.google.com:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(GET /register/)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/register/
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57624: clientdisconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57076: serverconnect
+  -> ('android.clients.google.com', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57076: Establish TLS with server
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, text/html; charset=UTF-8, 31.67k)
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.45BABF6F37B861B5CD229EC18D5A1977.e.152/click HTTP/1.1" 200 0
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: request
+  -> Request(GET /v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmohd_OgrD8jwvU=?alt=proto)
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmohd_OgrD8jwvU=?alt=proto
+[35mDEBUG   [0m pages.registration_page:registration_page.py:69 Ожидаю появления сообщения об успешной регистрации
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element {'using': 'xpath', 'value': "//div[normalize-space()='Регистрация завершена']"}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57076: ALPN selected by server: http/1.1
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element HTTP/1.1" 200 0
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57076: Establish TLS with client
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.01842833850145549F1C308DCE3D9573.d.4A2013739630D3E3C7B92D5CAA9EBCA2.e.181"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){/*\n\n Copyright The Closure Library Authors.\n ...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.01842833850145549F1C308DCE3D9573.d.4A2013739630D3E3C7B92D5CAA9EBCA2.e.181'}]}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57716: response
+  -> Response(200, text/plain, 36b)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:52972: request
+  -> Request(GET /v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmohd_OgrD8jwvU=?alt=proto)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTQ2LjAuNzY4MC4xNjUSGQnnAwhu9k7adRIFDbtXVmohd_OgrD8jwvU=?alt=proto
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/execute/sync HTTP/1.1" 200 0
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57076: ALPN for client: b'http/1.1'
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 GET http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.4A2013739630D3E3C7B92D5CAA9EBCA2.e.181/text {}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "GET /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.4A2013739630D3E3C7B92D5CAA9EBCA2.e.181/text HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":"Регистрация завершена"} | headers=HTTPHeaderDict({'Content-Length': '53', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[32mINFO    [0m pages.registration_page:registration_page.py:74 Сообщение об успехе: Регистрация завершена
+[32mINFO    [0m pages.base_page:base_page.py:24 Переход на страницу 'Мой аккаунт'
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element {'using': 'xpath', 'value': "//a[normalize-space()='Мой аккаунт']"}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57076: request
+  -> Request(POST /checkin)
+[32mINFO    [0m seleniumwire.handler:handler.py:65 Capturing request: https://android.clients.google.com/checkin
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:52972: response
+  -> Response(200, text/plain, 36b)
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.01842833850145549F1C308DCE3D9573.d.4A2013739630D3E3C7B92D5CAA9EBCA2.e.182"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){/*\n\n Copyright The Closure Library Authors.\n ...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.01842833850145549F1C308DCE3D9573.d.4A2013739630D3E3C7B92D5CAA9EBCA2.e.182'}]}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/execute/sync HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 GET http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.4A2013739630D3E3C7B92D5CAA9EBCA2.e.182/enabled {}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "GET /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.4A2013739630D3E3C7B92D5CAA9EBCA2.e.182/enabled HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.4A2013739630D3E3C7B92D5CAA9EBCA2.e.182/click {}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57076: response
+  -> Response(200, application/x-protobuffer, 489b)
+[32mINFO    [0m seleniumwire.handler:handler.py:128 Capturing response: https://android.clients.google.com/checkin 200 OK
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51292: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:62071: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51292: Set new server address: mtalk.google.com:5228
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:64601: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51292: Establish TLS with client
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57076: request
+  -> Request(POST /c2dm/register3)
+[32mINFO    [0m seleniumwire.handler:handler.py:65 Capturing request: https://android.clients.google.com/c2dm/register3
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:62071: Set new server address: android.clients.google.com:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:62071: serverconnect
+  -> ('android.clients.google.com', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:62071: Establish TLS with server
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:64601: Set new server address: android.clients.google.com:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:64601: serverconnect
+  -> ('android.clients.google.com', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:64601: Establish TLS with server
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57076: response
+  -> Response(301, text/plain; charset=UTF-8, 45b)
+[32mINFO    [0m seleniumwire.handler:handler.py:128 Capturing response: https://android.clients.google.com/c2dm/register3 301 Moved Permanently
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:64601: ALPN selected by server: http/1.1
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:64601: Establish TLS with client
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51292: request
+  -> HTTP protocol error in client request: Bad HTTP request line: b')\x02\x98\x01'
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: request
+  -> Request(GET /my-account/)
+[35mDEBUG   [0m seleniumwire.handler:handler.py:45 Not capturing GET request: https://pizzeria.skillbox.cc/my-account/
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:51292: clientdisconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:62071: ALPN selected by server: http/1.1
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:62071: Establish TLS with client
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:64601: ALPN for client: b'http/1.1'
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:62071: ALPN for client: b'http/1.1'
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:57076: request
+  -> Request(POST /c2dm/register3)
+[32mINFO    [0m seleniumwire.handler:handler.py:65 Capturing request: https://android.clients.google.com/c2dm/register3
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:64601: request
+  -> Request(POST /c2dm/register3)
+[32mINFO    [0m seleniumwire.handler:handler.py:65 Capturing request: https://android.clients.google.com/c2dm/register3
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:53637: response
+  -> Response(200, text/html; charset=UTF-8, 40.42k)
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.4A2013739630D3E3C7B92D5CAA9EBCA2.e.182/click HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m pages.my_account_page:my_account_page.py:19 Ожидаю отображение имени пользователя в личном кабинете
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element {'using': 'css selector', 'value': '.woocommerce-MyAccount-content strong'}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/element HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.01842833850145549F1C308DCE3D9573.d.434142E0F14B1675E4EF331DAD5ED086.e.200"}} | headers=HTTPHeaderDict({'Content-Length': '127', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:64739: clientconnect
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 POST http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){/*\n\n Copyright The Closure Library Authors.\n ...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.01842833850145549F1C308DCE3D9573.d.434142E0F14B1675E4EF331DAD5ED086.e.200'}]}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:63671: clientconnect
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:63671: Set new server address: optimizationguide-pa.googleapis.com:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:64739: Set new server address: optimizationguide-pa.googleapis.com:443
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:63671: serverconnect
+  -> ('optimizationguide-pa.googleapis.com', 443)
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:64739: serverconnect
+  -> ('optimizationguide-pa.googleapis.com', 443)
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "POST /session/c8db65ebd4911c42688e6bffcce30859/execute/sync HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 GET http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.434142E0F14B1675E4EF331DAD5ED086.e.200/text {}
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:63671: Establish TLS with server
+[35mDEBUG   [0m seleniumwire.server:server.py:95 127.0.0.1:64739: Establish TLS with server
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "GET /session/c8db65ebd4911c42688e6bffcce30859/element/f.01842833850145549F1C308DCE3D9573.d.434142E0F14B1675E4EF331DAD5ED086.e.200/text HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":"testuser323"} | headers=HTTPHeaderDict({'Content-Length': '23', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request
+[32mINFO    [0m pages.my_account_page:my_account_page.py:24 Имя залогиненного пользователя: testuser323
+[35mDEBUG   [0m seleniumwire.storage:storage.py:321 Cleaning up C:\Users\Liliya\AppData\Local\Temp\.seleniumwire\storage-e51734cf-429b-4ff5-af09-1fc5c1a73bff
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:406 DELETE http://localhost:50469/session/c8db65ebd4911c42688e6bffcce30859 {}
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:50469 "DELETE /session/c8db65ebd4911c42688e6bffcce30859 HTTP/1.1" 200 0
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:439 Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[35mDEBUG   [0m selenium.webdriver.remote.remote_connection:remote_connection.py:468 Finished Request

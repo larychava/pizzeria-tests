@@ -1,0 +1,1 @@
+Capturing request: https://android.clients.google.com/c2dm/register3

@@ -1,0 +1,1 @@
+Capturing response: https://pizzeria.skillbox.cc/?wc-ajax=apply_coupon 200 OK

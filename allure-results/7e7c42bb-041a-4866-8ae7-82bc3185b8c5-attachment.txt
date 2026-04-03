@@ -1,1 +1,0 @@
-Capturing response: https://pizzeria.skillbox.cc/?wc-ajax=add_to_cart 200 OK

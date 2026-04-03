@@ -1,1 +1,0 @@
-Capturing response: https://pizzeria.skillbox.cc/my-account/ 302 Found

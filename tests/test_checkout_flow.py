@@ -31,8 +31,8 @@ def test_TC12_checkout_requires_auth_and_registration(browser):
     auth.click_register_button()
 
     registration = RegistrationPage(browser)
-    username = "testuser313"
-    email = "test994@test.com"
+    username = "testuser3167"
+    email = "test9967@test.com"
     password = "Qwerty123!"
 
     registration.register_new_user(

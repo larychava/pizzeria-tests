@@ -1,4 +1,5 @@
 import pytest
+import requests
 from webdriver_manager.chrome import ChromeDriverManager
 from selenium.webdriver.chrome.service import Service
 from pages.base_page import BasePage
@@ -11,6 +12,14 @@ import allure
 from allure_commons.types import AttachmentType
 
 
+def is_host_available():
+    try:
+        response = requests.get("https://pizzeria.skillbox.cc/", timeout=5, verify=False)
+        return response.status_code < 500
+    except requests.exceptions.RequestException:
+        return False
+
+
 def response_interceptor(request, response):
     if "wc-ajax=apply_coupon" in request.url:
         response.status_code = 500
@@ -20,6 +29,10 @@ def response_interceptor(request, response):
 
 @pytest.fixture
 def browser():
+    if not is_host_available():
+        pytest.xfail("Host https://pizzeria.skillbox.cc/ is unavailable")
+        return  # останавливаем фикстуру
+
     service = Service(ChromeDriverManager().install())
 
     chrome_options = Options()
@@ -30,7 +43,9 @@ def browser():
     seleniumwire_options = {
         'verify_ssl': False,
         'mitm_http2': False,
-        'ignore_http_methods': ['GET']
+        'ignore_http_methods': ['GET'],
+        'addr': '127.0.0.1',  # явный адрес прокси
+        'port': 8088,         # явный порт, чтобы не было конфликтов
     }
 
     driver = webdriver.Chrome(

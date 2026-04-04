@@ -91,12 +91,27 @@ class CartPage:
 
     def product_is_in_cart(self, product_name):
         logger.info(f"Проверяю, что товар '{product_name}' есть в корзине")
-        items = WebDriverWait(self.browser, 5).until(
-            EC.presence_of_all_elements_located(self.PRODUCT_NAME)
+
+        WebDriverWait(self.browser, 10).until(
+            EC.presence_of_element_located((By.CSS_SELECTOR, "table.shop_table"))
         )
-        result = any(product_name in item.text for item in items)
-        logger.info(f"Результат проверки: {result}")
-        return result
+
+        items = WebDriverWait(self.browser, 10).until(
+            EC.presence_of_all_elements_located((By.CSS_SELECTOR, "td.product-name"))
+        )
+
+        normalized_name = (
+            product_name.replace("«", '"').replace("»", '"').strip()
+        )
+
+        for item in items:
+            text = item.text.replace("«", '"').replace("»", '"').strip()
+            if normalized_name in text:
+                logger.info("Товар найден в корзине")
+                return True
+
+        logger.info("Товар НЕ найден в корзине")
+        return False
 
     def go_to_checkout(self):
         logger.info("Перехожу на страницу 'Оформление заказа'")
@@ -104,3 +119,48 @@ class CartPage:
             EC.element_to_be_clickable(self.CHECKOUT_MENU_LINK)
         )
         link.click()
+
+    def remove_all_coupons(self):
+        logger.info("Удаляю все купоны")
+
+        while True:
+            remove_buttons = self.browser.find_elements(By.CSS_SELECTOR, "a.woocommerce-remove-coupon")
+
+            if not remove_buttons:
+                logger.info("Купонов нет — удалять нечего")
+                break
+
+            btn = remove_buttons[0]
+            btn.click()
+
+            WebDriverWait(self.browser, 5).until_not(
+                EC.presence_of_element_located((By.CSS_SELECTOR, "tr.cart-discount"))
+            )
+
+    def remove_all_items(self):
+        logger.info("Удаляю все товары из корзины")
+
+        while True:
+            items = self.browser.find_elements(By.CSS_SELECTOR, "a.remove")
+
+            if not items:
+                logger.info("Товаров нет — корзина пуста")
+                break
+
+            item = items[0]
+            item.click()
+
+            WebDriverWait(self.browser, 5).until(
+                EC.staleness_of(item)
+            )
+
+    def clear_cart(self):
+        logger.info("Очищаю корзину полностью")
+
+        self.browser.get("https://pizzeria.skillbox.cc/cart/")
+
+        self.remove_all_coupons()
+
+        self.remove_all_items()
+
+        logger.info("Корзина очищена")

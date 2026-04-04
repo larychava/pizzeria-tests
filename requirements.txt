@@ -1,6 +1,6 @@
-pytest
-selenium
-selenium-wire
-webdriver-manager
-allure-pytest
-flake8
+pytest==9.0.2
+selenium==4.41.0
+selenium-wire==5.1.0
+webdriver-manager==4.0.2
+allure-pytest==2.15.3
+flake8==7.3.0

@@ -3,6 +3,7 @@ from datetime import date, timedelta
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
+from selenium.common.exceptions import TimeoutException
 
 logger = logging.getLogger(__name__)
 
@@ -225,13 +226,14 @@ class CheckoutPage:
         self.browser.execute_script("arguments[0].click();", button)
 
         if wait_for_ajax:
-            logger.debug("Ожидаю сообщение по купону")
-            WebDriverWait(self.browser, 10).until(
-                EC.any_of(
-                    EC.visibility_of_element_located(self.COUPON_SUCCESS),
-                    EC.visibility_of_element_located(self.COUPON_ERROR)
+            try:
+                WebDriverWait(self.browser, 10).until(
+                    EC.visibility_of_element_located(self.COUPON_SUCCESS)
                 )
-            )
+            except TimeoutException:
+
+                WebDriverWait(self.browser, 5).until_not(
+                    EC.presence_of_element_located(self.COUPON_ROWS))
 
     def get_coupon_error_text(self):
         logger.debug("Получаю текст ошибки купона")

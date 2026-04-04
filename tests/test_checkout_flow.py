@@ -10,6 +10,7 @@ from datetime import date, timedelta
 from pages.checkout_page import CheckoutPage
 import time
 import allure
+import uuid
 
 
 @allure.feature("Оформление заказа")
@@ -31,8 +32,9 @@ def test_TC12_checkout_requires_auth_and_registration(browser):
     auth.click_register_button()
 
     registration = RegistrationPage(browser)
-    username = "testuser3167"
-    email = "test9967@test.com"
+    uid = uuid.uuid4().hex[:4]
+    username = f"u{uid}"
+    email = f"{uid}@t.com"
     password = "Qwerty123!"
 
     registration.register_new_user(

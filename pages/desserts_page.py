@@ -18,7 +18,7 @@ class DessertsPage(ProductsPage):
         "li.product .price .woocommerce-Price-amount",
                      )
     ADD_TO_CART_BUTTON = (By.CSS_SELECTOR, "a.add_to_cart_button")
-    PRODUCT_TITLE = (By.CSS_SELECTOR, ".collection_title h3")
+    PRODUCT_TITLE = (By.CSS_SELECTOR, "h3.collection_title")
     RIGHT_HANDLE = (
         By.CSS_SELECTOR,
         ".price_slider .ui-slider-handle:last-child",
@@ -38,30 +38,34 @@ class DessertsPage(ProductsPage):
 
     def set_max_price(self, price):
         logger.info(f"Устанавливаю максимальную цену: {price}")
+
         right_handle = WebDriverWait(self.browser, 10).until(
             EC.presence_of_element_located(self.RIGHT_HANDLE)
         )
-        logger.debug("Скроллю к ползунку цены")
+
         self.browser.execute_script(
             "arguments[0].scrollIntoView({block: 'center'});",
             right_handle
         )
-        logger.debug("Перемещаю правый ползунок цены")
+
         actions = ActionChains(self.browser)
         actions.click_and_hold(right_handle)
         actions.move_by_offset(-240, 0)
         actions.release()
         actions.perform()
-        old_url = self.browser.current_url
 
         logger.debug("Нажимаю кнопку 'Применить'")
         apply_btn = self.browser.find_element(*self.APPLY_BUTTON)
         apply_btn.click()
 
-        logger.debug("Ожидаю обновления страницы после фильтрации")
-        WebDriverWait(self.browser, 10).until(EC.url_changes(old_url))
+        logger.debug("Жду завершения AJAX-фильтрации")
         WebDriverWait(self.browser, 10).until(
-            EC.presence_of_all_elements_located(self.PRODUCT_PRICE)
+            EC.invisibility_of_element_located((By.CSS_SELECTOR, ".blockUI"))
+        )
+
+        logger.debug("Жду обновления списка товаров")
+        WebDriverWait(self.browser, 10).until(
+            EC.presence_of_all_elements_located(self.PRODUCTS)
         )
 
     def all_products_price_lte(self, max_price):
@@ -95,17 +99,41 @@ class DessertsPage(ProductsPage):
 
     def click_add_to_cart_button(self):
         logger.info("Добавляю товар в корзину")
-        button = WebDriverWait(self.browser, 5).until(
+
+        button = WebDriverWait(self.browser, 10).until(
             EC.element_to_be_clickable(self.ADD_TO_CART_BUTTON)
         )
         button.click()
 
-    def get_product_title(self):
-        logger.debug("Получаю название товара")
-        button = WebDriverWait(self.browser, 5).until(
-            EC.element_to_be_clickable(self.ADD_TO_CART_BUTTON)
+        WebDriverWait(self.browser, 10).until(
+            EC.presence_of_element_located(
+                (By.CSS_SELECTOR, "a.add_to_cart_button.added")
+            )
         )
-        label = button.get_attribute("aria-label")
-        name = label.replace("Add “", "").replace("” to your cart", "")
-        logger.info(f"Название товара: {name}")
-        return name.strip()
+
+    def get_product_title(self):
+        logger.info("Получаю название товара из карточки, связанной с кнопкой")
+
+        button = WebDriverWait(self.browser, 10).until(
+            EC.presence_of_element_located(self.ADD_TO_CART_BUTTON)
+        )
+
+        product = button.find_element(By.XPATH, "./ancestor::li[contains(@class, 'product')]")
+
+        title = product.find_element(By.CSS_SELECTOR, "h3").text
+
+        logger.info(f"Название товара: {title}")
+        return title.strip()
+
+    def go_to_cart(self):
+        logger.info("Перехожу в корзину")
+
+        cart_link = WebDriverWait(self.browser, 10).until(
+            EC.element_to_be_clickable((By.CSS_SELECTOR, "a.cart-contents.wcmenucart-contents"))
+        )
+
+        cart_link.click()
+
+        WebDriverWait(self.browser, 10).until(
+            EC.presence_of_element_located((By.CSS_SELECTOR, "form.woocommerce-cart-form"))
+        )

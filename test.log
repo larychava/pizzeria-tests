@@ -1,0 +1,669 @@
+[DEBUG][2026-04-04 18:24:11,988][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:12,004][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:12,004][selenium.webdriver.remote.remote_connection] POST http://localhost:64080/session/96d4ca069ca604917ce830546e5c277d/element/f.4667125D397EFBBB28DA27AD84C0A0A7.d.5CC913BA890A49C3ED024A4A6E5C22D4.e.32/click {}
+[DEBUG][2026-04-04 18:24:12,132][urllib3.connectionpool] http://localhost:64080 "POST /session/96d4ca069ca604917ce830546e5c277d/element/f.4667125D397EFBBB28DA27AD84C0A0A7.d.5CC913BA890A49C3ED024A4A6E5C22D4.e.32/click HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:12,178][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:12,180][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:12,180][pages.products_page] Получаю выбранный бортик
+[DEBUG][2026-04-04 18:24:12,189][selenium.webdriver.remote.remote_connection] POST http://localhost:64080/session/96d4ca069ca604917ce830546e5c277d/element {'using': 'css selector', 'value': 'select[name="board_pack"]'}
+[DEBUG][2026-04-04 18:24:12,221][urllib3.connectionpool] http://localhost:64080 "POST /session/96d4ca069ca604917ce830546e5c277d/element HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:12,221][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.4667125D397EFBBB28DA27AD84C0A0A7.d.5CC913BA890A49C3ED024A4A6E5C22D4.e.14"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:12,228][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:12,228][selenium.webdriver.remote.remote_connection] GET http://localhost:64080/session/96d4ca069ca604917ce830546e5c277d/element/f.4667125D397EFBBB28DA27AD84C0A0A7.d.5CC913BA890A49C3ED024A4A6E5C22D4.e.14/name {}
+[DEBUG][2026-04-04 18:24:12,262][urllib3.connectionpool] http://localhost:64080 "GET /session/96d4ca069ca604917ce830546e5c277d/element/f.4667125D397EFBBB28DA27AD84C0A0A7.d.5CC913BA890A49C3ED024A4A6E5C22D4.e.14/name HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:12,262][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":"select"} | headers=HTTPHeaderDict({'Content-Length': '18', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:12,262][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:12,262][selenium.webdriver.remote.remote_connection] GET http://localhost:64080/session/96d4ca069ca604917ce830546e5c277d/element/f.4667125D397EFBBB28DA27AD84C0A0A7.d.5CC913BA890A49C3ED024A4A6E5C22D4.e.14/attribute/multiple {}
+[DEBUG][2026-04-04 18:24:12,295][urllib3.connectionpool] http://localhost:64080 "GET /session/96d4ca069ca604917ce830546e5c277d/element/f.4667125D397EFBBB28DA27AD84C0A0A7.d.5CC913BA890A49C3ED024A4A6E5C22D4.e.14/attribute/multiple HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:12,295][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:12,295][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:12,311][selenium.webdriver.remote.remote_connection] POST http://localhost:64080/session/96d4ca069ca604917ce830546e5c277d/element/f.4667125D397EFBBB28DA27AD84C0A0A7.d.5CC913BA890A49C3ED024A4A6E5C22D4.e.14/elements {'using': 'tag name', 'value': 'option'}
+[DEBUG][2026-04-04 18:24:12,361][urllib3.connectionpool] http://localhost:64080 "POST /session/96d4ca069ca604917ce830546e5c277d/element/f.4667125D397EFBBB28DA27AD84C0A0A7.d.5CC913BA890A49C3ED024A4A6E5C22D4.e.14/elements HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:12,361][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"f.4667125D397EFBBB28DA27AD84C0A0A7.d.5CC913BA890A49C3ED024A4A6E5C22D4.e.34"},{"element-6066-11e4-a52e-4f735466cecf":"f.4667125D397EFBBB28DA27AD84C0A0A7.d.5CC913BA890A49C3ED024A4A6E5C22D4.e.32"},{"element-6066-11e4-a52e-4f735466cecf":"f.4667125D397EFBBB28DA27AD84C0A0A7.d.5CC913BA890A49C3ED024A4A6E5C22D4.e.36"}]} | headers=HTTPHeaderDict({'Content-Length': '362', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:12,361][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:12,361][selenium.webdriver.remote.remote_connection] GET http://localhost:64080/session/96d4ca069ca604917ce830546e5c277d/element/f.4667125D397EFBBB28DA27AD84C0A0A7.d.5CC913BA890A49C3ED024A4A6E5C22D4.e.34/selected {}
+[DEBUG][2026-04-04 18:24:12,425][urllib3.connectionpool] http://localhost:64080 "GET /session/96d4ca069ca604917ce830546e5c277d/element/f.4667125D397EFBBB28DA27AD84C0A0A7.d.5CC913BA890A49C3ED024A4A6E5C22D4.e.34/selected HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:12,461][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":false} | headers=HTTPHeaderDict({'Content-Length': '15', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:12,461][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:12,461][selenium.webdriver.remote.remote_connection] GET http://localhost:64080/session/96d4ca069ca604917ce830546e5c277d/element/f.4667125D397EFBBB28DA27AD84C0A0A7.d.5CC913BA890A49C3ED024A4A6E5C22D4.e.32/selected {}
+[DEBUG][2026-04-04 18:24:12,511][urllib3.connectionpool] http://localhost:64080 "GET /session/96d4ca069ca604917ce830546e5c277d/element/f.4667125D397EFBBB28DA27AD84C0A0A7.d.5CC913BA890A49C3ED024A4A6E5C22D4.e.32/selected HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:12,511][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:12,511][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:12,511][selenium.webdriver.remote.remote_connection] GET http://localhost:64080/session/96d4ca069ca604917ce830546e5c277d/element/f.4667125D397EFBBB28DA27AD84C0A0A7.d.5CC913BA890A49C3ED024A4A6E5C22D4.e.32/text {}
+[DEBUG][2026-04-04 18:24:12,578][urllib3.connectionpool] http://localhost:64080 "GET /session/96d4ca069ca604917ce830546e5c277d/element/f.4667125D397EFBBB28DA27AD84C0A0A7.d.5CC913BA890A49C3ED024A4A6E5C22D4.e.32/text HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:12,578][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":"Сырный - 55.00 р."} | headers=HTTPHeaderDict({'Content-Length': '36', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:12,586][selenium.webdriver.remote.remote_connection] Finished Request
+[INFO][2026-04-04 18:24:12,586][pages.products_page] Выбранный бортик: Сырный - 55.00 р.
+[DEBUG][2026-04-04 18:24:12,595][seleniumwire.storage] Cleaning up C:\Users\Liliya\AppData\Local\Temp\.seleniumwire\storage-2a3746bc-6acf-4ae6-ac3b-37a78214b142
+[DEBUG][2026-04-04 18:24:12,595][selenium.webdriver.remote.remote_connection] DELETE http://localhost:64080/session/96d4ca069ca604917ce830546e5c277d {}
+[DEBUG][2026-04-04 18:24:12,921][urllib3.connectionpool] http://localhost:64080 "DELETE /session/96d4ca069ca604917ce830546e5c277d HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:12,921][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:12,921][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:15,011][urllib3.connectionpool] Starting new HTTPS connection (1): pizzeria.skillbox.cc:443
+[DEBUG][2026-04-04 18:24:15,514][urllib3.connectionpool] https://pizzeria.skillbox.cc:443 "GET / HTTP/1.1" 200 None
+[INFO][2026-04-04 18:24:15,564][WDM] ====== WebDriver manager ======
+[INFO][2026-04-04 18:24:16,845][WDM] Get LATEST chromedriver version for google-chrome
+[DEBUG][2026-04-04 18:24:16,847][urllib3.connectionpool] Starting new HTTPS connection (1): googlechromelabs.github.io:443
+[DEBUG][2026-04-04 18:24:17,048][urllib3.connectionpool] https://googlechromelabs.github.io:443 "GET /chrome-for-testing/latest-patch-versions-per-build.json HTTP/1.1" 200 16017
+[INFO][2026-04-04 18:24:17,058][WDM] Get LATEST chromedriver version for google-chrome
+[DEBUG][2026-04-04 18:24:17,062][urllib3.connectionpool] Starting new HTTPS connection (1): googlechromelabs.github.io:443
+[DEBUG][2026-04-04 18:24:17,261][urllib3.connectionpool] https://googlechromelabs.github.io:443 "GET /chrome-for-testing/latest-patch-versions-per-build.json HTTP/1.1" 200 16017
+[INFO][2026-04-04 18:24:17,268][WDM] Driver [C:\Users\Liliya\.wdm\drivers\chromedriver\win64\147.0.7727.50\chromedriver-win32/chromedriver.exe] found in cache
+[INFO][2026-04-04 18:24:17,270][seleniumwire.storage] Using default request storage
+[INFO][2026-04-04 18:24:17,281][seleniumwire.backend] Created proxy listening on 127.0.0.1:8088
+[DEBUG][2026-04-04 18:24:17,281][selenium.webdriver.common.driver_finder] Skipping Selenium Manager; path to chrome driver specified in Service class: C:\Users\Liliya\.wdm\drivers\chromedriver\win64\147.0.7727.50\chromedriver-win32/chromedriver.exe
+[DEBUG][2026-04-04 18:24:17,289][selenium.webdriver.common.service] Started executable: `C:\Users\Liliya\.wdm\drivers\chromedriver\win64\147.0.7727.50\chromedriver-win32/chromedriver.exe` in a child process with pid: 15784 using 0 to output -3
+[DEBUG][2026-04-04 18:24:17,807][selenium.webdriver.remote.remote_connection] POST http://localhost:61926/session {'capabilities': {'firstMatch': [{}], 'alwaysMatch': {'browserName': 'chrome', 'pageLoadStrategy': <PageLoadStrategy.normal: 'normal'>, 'proxy': {'proxyType': 'manual', 'httpProxy': '127.0.0.1:8088', 'sslProxy': '127.0.0.1:8088'}, 'acceptInsecureCerts': True, 'goog:chromeOptions': {'extensions': [], 'args': ['--ignore-certificate-errors', '--allow-insecure-localhost', '--allow-running-insecure-content', '--proxy-bypass-list=<-loopback>']}}}}
+[DEBUG][2026-04-04 18:24:17,807][urllib3.connectionpool] Starting new HTTP connection (1): localhost:61926
+[DEBUG][2026-04-04 18:24:18,265][seleniumwire.server] 127.0.0.1:53484: clientconnect
+[DEBUG][2026-04-04 18:24:18,274][seleniumwire.server] 127.0.0.1:53484: request
+  -> Request(GET clients2.google.com:80/time/1/current?cup2key=10:M1J3onz1T85EVbFOHGUqR6-bzdLHfcOgTpHORuseM8k&cup2hreq=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
+[DEBUG][2026-04-04 18:24:18,275][seleniumwire.handler] Not capturing GET request: http://clients2.google.com/time/1/current?cup2key=10:M1J3onz1T85EVbFOHGUqR6-bzdLHfcOgTpHORuseM8k&cup2hreq=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+[DEBUG][2026-04-04 18:24:18,275][seleniumwire.server] 127.0.0.1:53484: Set new server address: clients2.google.com:80
+[DEBUG][2026-04-04 18:24:18,281][seleniumwire.server] 127.0.0.1:53484: serverconnect
+  -> ('clients2.google.com', 80)
+[DEBUG][2026-04-04 18:24:18,310][seleniumwire.server] 127.0.0.1:53860: clientconnect
+[DEBUG][2026-04-04 18:24:18,318][seleniumwire.server] 127.0.0.1:61445: clientconnect
+[DEBUG][2026-04-04 18:24:18,325][seleniumwire.server] 127.0.0.1:61445: Set new server address: www.google.com:443
+[DEBUG][2026-04-04 18:24:18,328][seleniumwire.server] 127.0.0.1:53860: Set new server address: accounts.google.com:443
+[DEBUG][2026-04-04 18:24:18,333][seleniumwire.server] 127.0.0.1:61445: serverconnect
+  -> ('www.google.com', 443)
+[DEBUG][2026-04-04 18:24:18,333][seleniumwire.server] 127.0.0.1:53860: serverconnect
+  -> ('accounts.google.com', 443)
+[DEBUG][2026-04-04 18:24:18,335][seleniumwire.server] 127.0.0.1:53860: Establish TLS with server
+[DEBUG][2026-04-04 18:24:18,336][seleniumwire.server] 127.0.0.1:61445: Establish TLS with server
+[DEBUG][2026-04-04 18:24:18,437][seleniumwire.server] 127.0.0.1:53484: response
+  -> Response(200, application/json; charset=utf-8, 103b)
+[DEBUG][2026-04-04 18:24:18,445][seleniumwire.server] 127.0.0.1:53484: serverdisconnect
+  -> ('clients2.google.com', 80)
+[DEBUG][2026-04-04 18:24:18,447][seleniumwire.server] 127.0.0.1:55618: clientconnect
+[DEBUG][2026-04-04 18:24:18,450][seleniumwire.server] 127.0.0.1:62189: clientconnect
+[DEBUG][2026-04-04 18:24:18,461][seleniumwire.server] 127.0.0.1:62189: Set new server address: www.google.com:443
+[DEBUG][2026-04-04 18:24:18,461][seleniumwire.server] 127.0.0.1:55618: Set new server address: accounts.google.com:443
+[DEBUG][2026-04-04 18:24:18,467][seleniumwire.server] 127.0.0.1:62189: serverconnect
+  -> ('www.google.com', 443)
+[DEBUG][2026-04-04 18:24:18,468][seleniumwire.server] 127.0.0.1:55618: serverconnect
+  -> ('accounts.google.com', 443)
+[DEBUG][2026-04-04 18:24:18,470][seleniumwire.server] 127.0.0.1:62189: Establish TLS with server
+[DEBUG][2026-04-04 18:24:18,472][seleniumwire.server] 127.0.0.1:55618: Establish TLS with server
+[DEBUG][2026-04-04 18:24:18,479][seleniumwire.server] 127.0.0.1:53860: ALPN selected by server: http/1.1
+[DEBUG][2026-04-04 18:24:18,480][seleniumwire.server] 127.0.0.1:53860: Establish TLS with client
+[DEBUG][2026-04-04 18:24:18,483][seleniumwire.server] 127.0.0.1:61445: ALPN selected by server: http/1.1
+[DEBUG][2026-04-04 18:24:18,485][seleniumwire.server] 127.0.0.1:61445: Establish TLS with client
+[DEBUG][2026-04-04 18:24:18,504][seleniumwire.server] 127.0.0.1:53860: ALPN for client: b'http/1.1'
+[DEBUG][2026-04-04 18:24:18,505][seleniumwire.server] 127.0.0.1:61445: ALPN for client: b'http/1.1'
+[DEBUG][2026-04-04 18:24:18,515][seleniumwire.server] 127.0.0.1:53860: Failed to send error response to client: ClientHandshakeException('Cannot establish TLS with client (sni: accounts.google.com): TlsException("SSL handshake error: SysCallError(10053, \'WSAECONNABORTED\')")')
+[DEBUG][2026-04-04 18:24:18,515][seleniumwire.server] 127.0.0.1:61445: Failed to send error response to client: ClientHandshakeException('Cannot establish TLS with client (sni: www.google.com): TlsException("SSL handshake error: SysCallError(10053, \'WSAECONNABORTED\')")')
+[DEBUG][2026-04-04 18:24:18,519][seleniumwire.server] 127.0.0.1:53860: serverdisconnect
+  -> ('accounts.google.com', 443)
+[DEBUG][2026-04-04 18:24:18,520][seleniumwire.server] 127.0.0.1:61445: serverdisconnect
+  -> ('www.google.com', 443)
+[DEBUG][2026-04-04 18:24:18,541][urllib3.connectionpool] http://localhost:61926 "POST /session HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:18,542][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":true,"browserName":"chrome","browserVersion":"147.0.7727.49","chrome":{"chromedriverVersion":"147.0.7727.50 (5a40bc538bcbf1b9f4010f026d38a8afa2821905-refs/branch-heads/7727@{#2019})","userDataDir":"C:\\Users\\Liliya\\AppData\\Local\\Temp\\scoped_dir15784_499132024"},"fedcm:accounts":true,"goog:chromeOptions":{"debuggerAddress":"localhost:61931"},"goog:processID":9428,"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{"httpProxy":"127.0.0.1:8088","proxyType":"manual","sslProxy":"127.0.0.1:8088"},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"4b3d6a2ba3d213ed1d9d9a486cf42129"}} | headers=HTTPHeaderDict({'Content-Length': '980', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:18,543][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:18,543][selenium.webdriver.remote.remote_connection] POST http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/window/maximize {}
+[DEBUG][2026-04-04 18:24:18,601][urllib3.connectionpool] http://localhost:61926 "POST /session/4b3d6a2ba3d213ed1d9d9a486cf42129/window/maximize HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:18,601][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":{"height":832,"width":1552,"x":-7,"y":-7}} | headers=HTTPHeaderDict({'Content-Length': '51', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:18,609][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:18,629][selenium.webdriver.remote.remote_connection] POST http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/url {'url': 'https://pizzeria.skillbox.cc/product/пицца-4-в-1/'}
+[DEBUG][2026-04-04 18:24:18,661][seleniumwire.server] 127.0.0.1:55618: ALPN selected by server: http/1.1
+[DEBUG][2026-04-04 18:24:18,674][seleniumwire.server] 127.0.0.1:55618: Establish TLS with client
+[DEBUG][2026-04-04 18:24:18,698][seleniumwire.server] 127.0.0.1:62189: ALPN selected by server: http/1.1
+[DEBUG][2026-04-04 18:24:18,699][seleniumwire.server] 127.0.0.1:62189: Establish TLS with client
+[DEBUG][2026-04-04 18:24:18,705][seleniumwire.server] 127.0.0.1:64724: clientconnect
+[DEBUG][2026-04-04 18:24:18,710][seleniumwire.server] 127.0.0.1:65010: clientconnect
+[DEBUG][2026-04-04 18:24:18,711][seleniumwire.server] 127.0.0.1:62189: ALPN for client: b'http/1.1'
+[DEBUG][2026-04-04 18:24:18,722][seleniumwire.server] 127.0.0.1:55618: ALPN for client: b'http/1.1'
+[DEBUG][2026-04-04 18:24:18,753][seleniumwire.server] 127.0.0.1:64724: Set new server address: pizzeria.skillbox.cc:443
+[DEBUG][2026-04-04 18:24:18,753][seleniumwire.server] 127.0.0.1:65010: Set new server address: pizzeria.skillbox.cc:443
+[DEBUG][2026-04-04 18:24:18,778][seleniumwire.server] 127.0.0.1:64724: serverconnect
+  -> ('pizzeria.skillbox.cc', 443)
+[DEBUG][2026-04-04 18:24:18,778][seleniumwire.server] 127.0.0.1:64724: Establish TLS with server
+[DEBUG][2026-04-04 18:24:18,789][seleniumwire.server] 127.0.0.1:65010: serverconnect
+  -> ('pizzeria.skillbox.cc', 443)
+[DEBUG][2026-04-04 18:24:18,794][seleniumwire.server] 127.0.0.1:65010: Establish TLS with server
+[DEBUG][2026-04-04 18:24:18,850][seleniumwire.server] 127.0.0.1:62189: request
+  -> Request(GET /async/folae?async=_fmt:pb&udm=50&client_locale=ru)
+[DEBUG][2026-04-04 18:24:18,854][seleniumwire.handler] Not capturing GET request: https://www.google.com/async/folae?async=_fmt:pb&udm=50&client_locale=ru
+[DEBUG][2026-04-04 18:24:18,922][seleniumwire.server] 127.0.0.1:55618: request
+  -> Request(POST /ListAccounts?gpsia=1&source=ChromiumBrowser&json=standard&laf=b64bin)
+[INFO][2026-04-04 18:24:18,931][seleniumwire.handler] Capturing request: https://accounts.google.com/ListAccounts?gpsia=1&source=ChromiumBrowser&json=standard&laf=b64bin
+[DEBUG][2026-04-04 18:24:19,044][seleniumwire.server] 127.0.0.1:62189: response
+  -> Response(200, application/x-protobuffer, 186b)
+[DEBUG][2026-04-04 18:24:19,144][seleniumwire.server] 127.0.0.1:55618: response
+  -> Response(200, no content)
+[INFO][2026-04-04 18:24:19,158][seleniumwire.handler] Capturing response: https://accounts.google.com/ListAccounts?gpsia=1&source=ChromiumBrowser&json=standard&laf=b64bin 200 OK
+[DEBUG][2026-04-04 18:24:19,179][seleniumwire.server] 127.0.0.1:64724: ALPN selected by server: http/1.1
+[DEBUG][2026-04-04 18:24:19,186][seleniumwire.server] 127.0.0.1:64724: Establish TLS with client
+[DEBUG][2026-04-04 18:24:19,198][seleniumwire.server] 127.0.0.1:65010: ALPN selected by server: http/1.1
+[DEBUG][2026-04-04 18:24:19,203][seleniumwire.server] 127.0.0.1:65010: Establish TLS with client
+[DEBUG][2026-04-04 18:24:19,243][seleniumwire.server] 127.0.0.1:65010: ALPN for client: b'http/1.1'
+[DEBUG][2026-04-04 18:24:19,256][seleniumwire.server] 127.0.0.1:64724: ALPN for client: b'http/1.1'
+[DEBUG][2026-04-04 18:24:19,364][seleniumwire.server] 127.0.0.1:65010: request
+  -> Request(GET /product/%D0%BF%D0%B8%D1%86%D1%86%D0%B0-4-%D0%B2-1/)
+[DEBUG][2026-04-04 18:24:19,372][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/product/%D0%BF%D0%B8%D1%86%D1%86%D0%B0-4-%D0%B2-1/
+[DEBUG][2026-04-04 18:24:19,454][seleniumwire.server] 127.0.0.1:53484: clientdisconnect
+[DEBUG][2026-04-04 18:24:19,545][seleniumwire.server] 127.0.0.1:53860: clientdisconnect
+[DEBUG][2026-04-04 18:24:19,549][seleniumwire.server] 127.0.0.1:61445: clientdisconnect
+[DEBUG][2026-04-04 18:24:19,707][seleniumwire.server] 127.0.0.1:65010: response
+  -> Response(200, text/html; charset=UTF-8, 59.74k)
+[DEBUG][2026-04-04 18:24:19,743][seleniumwire.server] 127.0.0.1:60784: clientconnect
+[DEBUG][2026-04-04 18:24:19,754][seleniumwire.server] 127.0.0.1:59827: clientconnect
+[DEBUG][2026-04-04 18:24:19,769][seleniumwire.server] 127.0.0.1:50783: clientconnect
+[DEBUG][2026-04-04 18:24:19,782][seleniumwire.server] 127.0.0.1:53411: clientconnect
+[DEBUG][2026-04-04 18:24:19,794][seleniumwire.server] 127.0.0.1:56219: clientconnect
+[DEBUG][2026-04-04 18:24:19,815][seleniumwire.server] 127.0.0.1:60784: Set new server address: pizzeria.skillbox.cc:443
+[DEBUG][2026-04-04 18:24:19,846][seleniumwire.server] 127.0.0.1:60784: serverconnect
+  -> ('pizzeria.skillbox.cc', 443)
+[DEBUG][2026-04-04 18:24:19,857][seleniumwire.server] 127.0.0.1:60784: Establish TLS with server
+[DEBUG][2026-04-04 18:24:19,872][seleniumwire.server] 127.0.0.1:59827: Set new server address: pizzeria.skillbox.cc:443
+[DEBUG][2026-04-04 18:24:19,881][seleniumwire.server] 127.0.0.1:53411: Set new server address: pizzeria.skillbox.cc:443
+[DEBUG][2026-04-04 18:24:19,891][seleniumwire.server] 127.0.0.1:50783: Set new server address: pizzeria.skillbox.cc:443
+[DEBUG][2026-04-04 18:24:19,907][seleniumwire.server] 127.0.0.1:59827: serverconnect
+  -> ('pizzeria.skillbox.cc', 443)
+[DEBUG][2026-04-04 18:24:19,915][seleniumwire.server] 127.0.0.1:56219: Set new server address: fonts.googleapis.com:443
+[DEBUG][2026-04-04 18:24:19,920][seleniumwire.server] 127.0.0.1:50783: serverconnect
+  -> ('pizzeria.skillbox.cc', 443)
+[DEBUG][2026-04-04 18:24:19,942][seleniumwire.server] 127.0.0.1:53411: serverconnect
+  -> ('pizzeria.skillbox.cc', 443)
+[DEBUG][2026-04-04 18:24:19,949][seleniumwire.server] 127.0.0.1:64724: request
+  -> Request(GET /wp-includes/css/dist/block-library/theme.min.css?ver=5.5.7)
+[DEBUG][2026-04-04 18:24:19,949][seleniumwire.server] 127.0.0.1:50783: Establish TLS with server
+[DEBUG][2026-04-04 18:24:19,952][seleniumwire.server] 127.0.0.1:59827: Establish TLS with server
+[DEBUG][2026-04-04 18:24:19,967][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/css/dist/block-library/theme.min.css?ver=5.5.7
+[DEBUG][2026-04-04 18:24:19,983][seleniumwire.server] 127.0.0.1:53411: Establish TLS with server
+[DEBUG][2026-04-04 18:24:19,991][seleniumwire.server] 127.0.0.1:56219: serverconnect
+  -> ('fonts.googleapis.com', 443)
+[DEBUG][2026-04-04 18:24:19,999][seleniumwire.server] 127.0.0.1:65010: request
+  -> Request(GET /wp-includes/css/dist/block-library/style.min.css?ver=5.5.7)
+[DEBUG][2026-04-04 18:24:20,007][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/css/dist/block-library/style.min.css?ver=5.5.7
+[DEBUG][2026-04-04 18:24:20,029][seleniumwire.server] 127.0.0.1:56219: Establish TLS with server
+[DEBUG][2026-04-04 18:24:20,108][seleniumwire.server] 127.0.0.1:64724: response
+  -> Response(200, text/css, 2.17k)
+[DEBUG][2026-04-04 18:24:20,212][seleniumwire.server] 127.0.0.1:64724: request
+  -> Request(GET /wp-content/plugins/woocommerce/packages/woocommerce-blocks/build/vendors-style.css?ver=3.1.0)
+[DEBUG][2026-04-04 18:24:20,216][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/packages/woocommerce-blocks/build/vendors-style.css?ver=3.1.0
+[DEBUG][2026-04-04 18:24:20,219][seleniumwire.server] 127.0.0.1:60784: ALPN selected by server: http/1.1
+[DEBUG][2026-04-04 18:24:20,223][seleniumwire.server] 127.0.0.1:60784: Establish TLS with client
+[DEBUG][2026-04-04 18:24:20,232][seleniumwire.server] 127.0.0.1:65010: response
+  -> Response(200, text/css, 52.64k)
+[DEBUG][2026-04-04 18:24:20,244][seleniumwire.server] 127.0.0.1:59827: ALPN selected by server: http/1.1
+[DEBUG][2026-04-04 18:24:20,249][seleniumwire.server] 127.0.0.1:59827: Establish TLS with client
+[DEBUG][2026-04-04 18:24:20,254][seleniumwire.server] 127.0.0.1:60784: ALPN for client: b'http/1.1'
+[DEBUG][2026-04-04 18:24:20,277][seleniumwire.server] 127.0.0.1:56219: ALPN selected by server: http/1.1
+[DEBUG][2026-04-04 18:24:20,290][seleniumwire.server] 127.0.0.1:56219: Establish TLS with client
+[DEBUG][2026-04-04 18:24:20,295][seleniumwire.server] 127.0.0.1:59827: ALPN for client: b'http/1.1'
+[DEBUG][2026-04-04 18:24:20,306][seleniumwire.server] 127.0.0.1:50783: ALPN selected by server: http/1.1
+[DEBUG][2026-04-04 18:24:20,317][seleniumwire.server] 127.0.0.1:50783: Establish TLS with client
+[DEBUG][2026-04-04 18:24:20,322][seleniumwire.server] 127.0.0.1:53411: ALPN selected by server: http/1.1
+[DEBUG][2026-04-04 18:24:20,331][seleniumwire.server] 127.0.0.1:53411: Establish TLS with client
+[DEBUG][2026-04-04 18:24:20,345][seleniumwire.server] 127.0.0.1:50783: ALPN for client: b'http/1.1'
+[DEBUG][2026-04-04 18:24:20,363][seleniumwire.server] 127.0.0.1:53411: ALPN for client: b'http/1.1'
+[DEBUG][2026-04-04 18:24:20,410][seleniumwire.server] 127.0.0.1:64724: response
+  -> Response(200, text/css, 2.9k)
+[DEBUG][2026-04-04 18:24:20,421][seleniumwire.server] 127.0.0.1:65010: request
+  -> Request(GET /wp-content/plugins/woocommerce/packages/woocommerce-blocks/build/style.css?ver=3.1.0)
+[DEBUG][2026-04-04 18:24:20,444][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/packages/woocommerce-blocks/build/style.css?ver=3.1.0
+[DEBUG][2026-04-04 18:24:20,458][seleniumwire.server] 127.0.0.1:56219: ALPN for client: b'http/1.1'
+[DEBUG][2026-04-04 18:24:20,477][seleniumwire.server] 127.0.0.1:60784: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/css/photoswipe/photoswipe.min.css?ver=4.5.3)
+[DEBUG][2026-04-04 18:24:20,481][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/css/photoswipe/photoswipe.min.css?ver=4.5.3
+[DEBUG][2026-04-04 18:24:20,536][seleniumwire.server] 127.0.0.1:64724: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=4.5.3)
+[DEBUG][2026-04-04 18:24:20,544][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=4.5.3
+[DEBUG][2026-04-04 18:24:20,558][seleniumwire.server] 127.0.0.1:59827: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/css/photoswipe/default-skin/default-skin.min.css?ver=4.5.3)
+[DEBUG][2026-04-04 18:24:20,562][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/css/photoswipe/default-skin/default-skin.min.css?ver=4.5.3
+[DEBUG][2026-04-04 18:24:20,581][seleniumwire.server] 127.0.0.1:50783: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=4.5.3)
+[DEBUG][2026-04-04 18:24:20,588][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=4.5.3
+[DEBUG][2026-04-04 18:24:20,639][seleniumwire.server] 127.0.0.1:60784: response
+  -> Response(200, text/css, 3.07k)
+[DEBUG][2026-04-04 18:24:20,659][seleniumwire.server] 127.0.0.1:53411: request
+  -> Request(GET /wp-content/themes/accesspress-store/css/font-awesome.min.css?ver=5.5.7)
+[DEBUG][2026-04-04 18:24:20,671][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/css/font-awesome.min.css?ver=5.5.7
+[DEBUG][2026-04-04 18:24:20,696][seleniumwire.server] 127.0.0.1:56219: request
+  -> Request(GET /css?family=Open+Sans%3A400%2C600%2C700%2C300%7COswald%3A400%2C700%2C300%7CDosis%3A400%2C300%2C500%2C600%2C700%7CLato%3A300%2C400%2C700%2C900&ver=5.5.7)
+[DEBUG][2026-04-04 18:24:20,714][seleniumwire.handler] Not capturing GET request: https://fonts.googleapis.com/css?family=Open+Sans%3A400%2C600%2C700%2C300%7COswald%3A400%2C700%2C300%7CDosis%3A400%2C300%2C500%2C600%2C700%7CLato%3A300%2C400%2C700%2C900&ver=5.5.7
+[DEBUG][2026-04-04 18:24:20,729][seleniumwire.server] 127.0.0.1:59827: response
+  -> Response(200, text/css, 7.7k)
+[DEBUG][2026-04-04 18:24:20,747][seleniumwire.server] 127.0.0.1:65010: response
+  -> Response(200, text/css, 151.64k)
+[DEBUG][2026-04-04 18:24:20,784][seleniumwire.server] 127.0.0.1:64724: response
+  -> Response(200, text/css, 61.05k)
+[DEBUG][2026-04-04 18:24:20,816][seleniumwire.server] 127.0.0.1:60784: request
+  -> Request(GET /wp-content/themes/accesspress-store/css/animate.css?ver=5.5.7)
+[DEBUG][2026-04-04 18:24:20,824][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/css/animate.css?ver=5.5.7
+[DEBUG][2026-04-04 18:24:20,833][seleniumwire.server] 127.0.0.1:50783: response
+  -> Response(200, text/css, 17.23k)
+[DEBUG][2026-04-04 18:24:20,877][seleniumwire.server] 127.0.0.1:53411: response
+  -> Response(200, text/css, 30.27k)
+[DEBUG][2026-04-04 18:24:20,956][seleniumwire.server] 127.0.0.1:65010: request
+  -> Request(GET /wp-content/themes/accesspress-store/css/ticker-style.css?ver=5.5.7)
+[DEBUG][2026-04-04 18:24:20,961][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/css/ticker-style.css?ver=5.5.7
+[DEBUG][2026-04-04 18:24:20,996][seleniumwire.server] 127.0.0.1:53411: request
+  -> Request(GET /wp-content/themes/accesspress-store/css/responsive.css?ver=5.5.7)
+[DEBUG][2026-04-04 18:24:21,011][seleniumwire.server] 127.0.0.1:64724: request
+  -> Request(GET /wp-content/themes/accesspress-store/style.css?ver=5.5.7)
+[DEBUG][2026-04-04 18:24:21,016][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/style.css?ver=5.5.7
+[DEBUG][2026-04-04 18:24:21,021][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/css/responsive.css?ver=5.5.7
+[DEBUG][2026-04-04 18:24:21,027][seleniumwire.server] 127.0.0.1:59827: request
+  -> Request(GET /wp-content/themes/accesspress-store/css/slick.css?ver=5.5.7)
+[DEBUG][2026-04-04 18:24:21,036][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/css/slick.css?ver=5.5.7
+[DEBUG][2026-04-04 18:24:21,043][seleniumwire.server] 127.0.0.1:56219: response
+  -> Response(200, text/css; charset=utf-8, 2.19k)
+[DEBUG][2026-04-04 18:24:21,053][seleniumwire.server] 127.0.0.1:50783: request
+  -> Request(GET /wp-content/themes/accesspress-store/css/keyboard.css?ver=5.5.7)
+[DEBUG][2026-04-04 18:24:21,062][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/css/keyboard.css?ver=5.5.7
+[DEBUG][2026-04-04 18:24:21,069][seleniumwire.server] 127.0.0.1:55432: clientconnect
+[DEBUG][2026-04-04 18:24:21,085][seleniumwire.server] 127.0.0.1:60784: response
+  -> Response(200, text/css, 55.76k)
+[DEBUG][2026-04-04 18:24:21,101][seleniumwire.server] 127.0.0.1:55432: Set new server address: fonts.gstatic.com:443
+[DEBUG][2026-04-04 18:24:21,121][seleniumwire.server] 127.0.0.1:65010: response
+  -> Response(200, text/css, 3k)
+[DEBUG][2026-04-04 18:24:21,130][seleniumwire.server] 127.0.0.1:55432: serverconnect
+  -> ('fonts.gstatic.com', 443)
+[DEBUG][2026-04-04 18:24:21,141][seleniumwire.server] 127.0.0.1:55432: Establish TLS with server
+[DEBUG][2026-04-04 18:24:21,209][seleniumwire.server] 127.0.0.1:59827: response
+  -> Response(200, text/css, 1.9k)
+[DEBUG][2026-04-04 18:24:21,246][seleniumwire.server] 127.0.0.1:60784: request
+  -> Request(GET /wp-includes/js/jquery/jquery.js?ver=1.12.4-wp)
+[DEBUG][2026-04-04 18:24:21,264][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/js/jquery/jquery.js?ver=1.12.4-wp
+[DEBUG][2026-04-04 18:24:21,271][seleniumwire.server] 127.0.0.1:53411: response
+  -> Response(200, text/css, 52.73k)
+[DEBUG][2026-04-04 18:24:21,279][seleniumwire.server] 127.0.0.1:64724: response
+  -> Response(200, text/css, 168.93k)
+[DEBUG][2026-04-04 18:24:21,285][seleniumwire.server] 127.0.0.1:50783: response
+  -> Response(200, text/css, 14.15k)
+[DEBUG][2026-04-04 18:24:21,331][seleniumwire.server] 127.0.0.1:64724: request
+  -> Request(GET /wp-content/uploads/2021/10/1404945-e1634803362836.png)
+[DEBUG][2026-04-04 18:24:21,337][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/1404945-e1634803362836.png
+[DEBUG][2026-04-04 18:24:21,340][seleniumwire.server] 127.0.0.1:55432: ALPN selected by server: http/1.1
+[DEBUG][2026-04-04 18:24:21,348][seleniumwire.server] 127.0.0.1:55432: Establish TLS with client
+[DEBUG][2026-04-04 18:24:21,349][seleniumwire.server] 127.0.0.1:53411: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.70)
+[DEBUG][2026-04-04 18:24:21,355][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.70
+[DEBUG][2026-04-04 18:24:21,398][seleniumwire.server] 127.0.0.1:55432: ALPN for client: b'http/1.1'
+[DEBUG][2026-04-04 18:24:21,451][seleniumwire.server] 127.0.0.1:64724: response
+  -> Response(200, image/png, 3.32k)
+[DEBUG][2026-04-04 18:24:21,460][seleniumwire.server] 127.0.0.1:60784: response
+  -> Response(200, application/javascript, 94.6k)
+[DEBUG][2026-04-04 18:24:21,473][seleniumwire.server] 127.0.0.1:53411: response
+  -> Response(200, application/javascript, 9.34k)
+[DEBUG][2026-04-04 18:24:21,501][seleniumwire.server] 127.0.0.1:64724: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=4.5.3)
+[DEBUG][2026-04-04 18:24:21,503][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=4.5.3
+[DEBUG][2026-04-04 18:24:21,597][seleniumwire.server] 127.0.0.1:60784: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/flexslider/jquery.flexslider.min.js?ver=2.7.2)
+[DEBUG][2026-04-04 18:24:21,605][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/flexslider/jquery.flexslider.min.js?ver=2.7.2
+[DEBUG][2026-04-04 18:24:21,625][seleniumwire.server] 127.0.0.1:65010: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/frontend/single-product.min.js?ver=4.5.3)
+[DEBUG][2026-04-04 18:24:21,634][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/frontend/single-product.min.js?ver=4.5.3
+[DEBUG][2026-04-04 18:24:21,646][seleniumwire.server] 127.0.0.1:59827: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe-ui-default.min.js?ver=4.1.1)
+[DEBUG][2026-04-04 18:24:21,651][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe-ui-default.min.js?ver=4.1.1
+[DEBUG][2026-04-04 18:24:21,664][seleniumwire.server] 127.0.0.1:50783: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe.min.js?ver=4.1.1)
+[DEBUG][2026-04-04 18:24:21,670][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe.min.js?ver=4.1.1
+[DEBUG][2026-04-04 18:24:21,670][seleniumwire.server] 127.0.0.1:64724: response
+  -> Response(200, application/javascript, 2.97k)
+[DEBUG][2026-04-04 18:24:21,679][seleniumwire.server] 127.0.0.1:53411: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/zoom/jquery.zoom.min.js?ver=1.7.21)
+[DEBUG][2026-04-04 18:24:21,684][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/zoom/jquery.zoom.min.js?ver=1.7.21
+[DEBUG][2026-04-04 18:24:21,723][seleniumwire.server] 127.0.0.1:64724: request
+  -> Request(GET /wp-content/themes/accesspress-store/images/drop.png)
+[DEBUG][2026-04-04 18:24:21,736][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/images/drop.png
+[DEBUG][2026-04-04 18:24:21,757][seleniumwire.server] 127.0.0.1:60784: response
+  -> Response(200, application/javascript, 22.32k)
+[DEBUG][2026-04-04 18:24:21,769][seleniumwire.server] 127.0.0.1:65010: response
+  -> Response(200, application/javascript, 6.2k)
+[DEBUG][2026-04-04 18:24:21,780][seleniumwire.server] 127.0.0.1:59827: response
+  -> Response(200, application/javascript, 9.65k)
+[DEBUG][2026-04-04 18:24:21,823][seleniumwire.server] 127.0.0.1:53411: response
+  -> Response(200, application/javascript, 2.6k)
+[DEBUG][2026-04-04 18:24:21,867][seleniumwire.server] 127.0.0.1:50783: response
+  -> Response(200, application/javascript, 30.8k)
+[DEBUG][2026-04-04 18:24:21,900][seleniumwire.server] 127.0.0.1:64724: response
+  -> Response(200, image/png, 2.97k)
+[DEBUG][2026-04-04 18:24:21,911][seleniumwire.server] 127.0.0.1:59827: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4)
+[DEBUG][2026-04-04 18:24:21,916][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4
+[DEBUG][2026-04-04 18:24:21,962][seleniumwire.server] 127.0.0.1:53411: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=4.5.3)
+[DEBUG][2026-04-04 18:24:22,016][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=4.5.3
+[DEBUG][2026-04-04 18:24:22,021][seleniumwire.server] 127.0.0.1:60784: request
+  -> Request(GET /wp-content/themes/accesspress-store/js/navigation.js?ver=20120206)
+[DEBUG][2026-04-04 18:24:22,024][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/js/navigation.js?ver=20120206
+[DEBUG][2026-04-04 18:24:22,036][seleniumwire.server] 127.0.0.1:65010: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js?ver=4.5.3)
+[DEBUG][2026-04-04 18:24:22,038][seleniumwire.server] 127.0.0.1:50783: request
+  -> Request(GET /wp-content/themes/accesspress-store/js/slick.js?ver=1.5.0)
+[DEBUG][2026-04-04 18:24:22,041][seleniumwire.server] 127.0.0.1:64724: request
+  -> Request(GET /wp-content/themes/accesspress-store/js/wow.min.js?ver=1.1.2)
+[DEBUG][2026-04-04 18:24:22,045][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/frontend/cart-fragments.min.js?ver=4.5.3
+[DEBUG][2026-04-04 18:24:22,045][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/js/wow.min.js?ver=1.1.2
+[DEBUG][2026-04-04 18:24:22,053][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/js/slick.js?ver=1.5.0
+[DEBUG][2026-04-04 18:24:22,065][seleniumwire.server] 127.0.0.1:59827: response
+  -> Response(200, application/javascript, 1.8k)
+[DEBUG][2026-04-04 18:24:22,086][seleniumwire.server] 127.0.0.1:59827: request
+  -> Request(GET /wp-content/themes/accesspress-store/js/jquery.ticker.js?ver=1.0.0)
+[DEBUG][2026-04-04 18:24:22,086][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/js/jquery.ticker.js?ver=1.0.0
+[DEBUG][2026-04-04 18:24:22,119][seleniumwire.server] 127.0.0.1:53411: response
+  -> Response(200, application/javascript, 2k)
+[DEBUG][2026-04-04 18:24:22,143][seleniumwire.server] 127.0.0.1:60784: response
+  -> Response(200, application/javascript, 1.08k)
+[DEBUG][2026-04-04 18:24:22,178][seleniumwire.server] 127.0.0.1:65010: response
+  -> Response(200, application/javascript, 2.87k)
+[DEBUG][2026-04-04 18:24:22,228][seleniumwire.server] 127.0.0.1:64724: response
+  -> Response(200, application/javascript, 7.99k)
+[DEBUG][2026-04-04 18:24:22,249][seleniumwire.server] 127.0.0.1:50783: response
+  -> Response(200, application/javascript, 68.54k)
+[DEBUG][2026-04-04 18:24:22,268][seleniumwire.server] 127.0.0.1:53411: request
+  -> Request(GET /wp-content/themes/accesspress-store/js/skip-link-focus-fix.js?ver=20130115)
+[DEBUG][2026-04-04 18:24:22,276][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/js/skip-link-focus-fix.js?ver=20130115
+[DEBUG][2026-04-04 18:24:22,276][seleniumwire.server] 127.0.0.1:60784: request
+  -> Request(GET /wp-content/themes/accesspress-store/js/custom.js?ver=1.0.0)
+[DEBUG][2026-04-04 18:24:22,293][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/js/custom.js?ver=1.0.0
+[DEBUG][2026-04-04 18:24:22,311][seleniumwire.server] 127.0.0.1:59827: response
+  -> Response(200, application/javascript, 15.59k)
+[DEBUG][2026-04-04 18:24:22,333][seleniumwire.server] 127.0.0.1:64724: request
+  -> Request(GET /wp-includes/js/wp-emoji-release.min.js?ver=5.5.7)
+[DEBUG][2026-04-04 18:24:22,349][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/js/wp-emoji-release.min.js?ver=5.5.7
+[DEBUG][2026-04-04 18:24:22,364][seleniumwire.server] 127.0.0.1:65010: request
+  -> Request(GET /wp-includes/js/wp-embed.min.js?ver=5.5.7)
+[DEBUG][2026-04-04 18:24:22,366][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/js/wp-embed.min.js?ver=5.5.7
+[DEBUG][2026-04-04 18:24:22,384][seleniumwire.server] 127.0.0.1:50783: request
+  -> Request(GET /wp-content/themes/accesspress-store/images/tab1.png)
+[DEBUG][2026-04-04 18:24:22,392][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/images/tab1.png
+[DEBUG][2026-04-04 18:24:22,411][seleniumwire.server] 127.0.0.1:53411: response
+  -> Response(200, application/javascript, 751b)
+[DEBUG][2026-04-04 18:24:22,422][seleniumwire.server] 127.0.0.1:59827: request
+  -> Request(GET /wp-content/themes/accesspress-store/images/li.png)
+[DEBUG][2026-04-04 18:24:22,430][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/images/li.png
+[DEBUG][2026-04-04 18:24:22,443][seleniumwire.server] 127.0.0.1:60784: response
+  -> Response(200, application/javascript, 4.93k)
+[DEBUG][2026-04-04 18:24:22,494][seleniumwire.server] 127.0.0.1:65010: response
+  -> Response(200, application/javascript, 1.39k)
+[DEBUG][2026-04-04 18:24:22,515][seleniumwire.server] 127.0.0.1:64724: response
+  -> Response(200, application/javascript, 13.9k)
+[DEBUG][2026-04-04 18:24:22,537][seleniumwire.server] 127.0.0.1:53411: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-natasha-filippovskaya-4394612-768x1091.jpg)
+[DEBUG][2026-04-04 18:24:22,539][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-natasha-filippovskaya-4394612-768x1091.jpg
+[DEBUG][2026-04-04 18:24:22,555][seleniumwire.server] 127.0.0.1:50783: response
+  -> Response(200, image/png, 1.16k)
+[DEBUG][2026-04-04 18:24:22,560][seleniumwire.server] 127.0.0.1:57226: clientconnect
+[DEBUG][2026-04-04 18:24:22,578][seleniumwire.server] 127.0.0.1:60784: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-cottonbro-4004422-300x300.jpg)
+[DEBUG][2026-04-04 18:24:22,582][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-cottonbro-4004422-300x300.jpg
+[DEBUG][2026-04-04 18:24:22,613][seleniumwire.server] 127.0.0.1:57226: Set new server address: content-autofill.googleapis.com:443
+[DEBUG][2026-04-04 18:24:22,633][seleniumwire.server] 127.0.0.1:59827: response
+  -> Response(200, image/png, 1020b)
+[DEBUG][2026-04-04 18:24:22,647][seleniumwire.server] 127.0.0.1:57226: serverconnect
+  -> ('content-autofill.googleapis.com', 443)
+[DEBUG][2026-04-04 18:24:22,652][seleniumwire.server] 127.0.0.1:57226: Establish TLS with server
+[DEBUG][2026-04-04 18:24:22,671][seleniumwire.server] 127.0.0.1:65010: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-katerina-holmes-5908222-300x300.jpg)
+[DEBUG][2026-04-04 18:24:22,671][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-katerina-holmes-5908222-300x300.jpg
+[DEBUG][2026-04-04 18:24:22,700][seleniumwire.server] 127.0.0.1:50783: request
+  -> Request(POST /?wc-ajax=get_refreshed_fragments)
+[INFO][2026-04-04 18:24:22,710][seleniumwire.handler] Capturing request: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments
+[DEBUG][2026-04-04 18:24:22,726][seleniumwire.server] 127.0.0.1:64724: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-alena-darmel-7322199-300x300.jpg)
+[DEBUG][2026-04-04 18:24:22,735][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-alena-darmel-7322199-300x300.jpg
+[DEBUG][2026-04-04 18:24:22,751][seleniumwire.server] 127.0.0.1:60784: response
+  -> Response(200, image/jpeg, 20.6k)
+[DEBUG][2026-04-04 18:24:22,797][seleniumwire.server] 127.0.0.1:57226: ALPN selected by server: http/1.1
+[DEBUG][2026-04-04 18:24:22,800][seleniumwire.server] 127.0.0.1:57226: Establish TLS with client
+[DEBUG][2026-04-04 18:24:22,831][seleniumwire.server] 127.0.0.1:53411: response
+  -> Response(200, image/jpeg, 208.37k)
+[DEBUG][2026-04-04 18:24:22,839][seleniumwire.server] 127.0.0.1:65010: response
+  -> Response(200, image/jpeg, 27.81k)
+[DEBUG][2026-04-04 18:24:22,879][seleniumwire.server] 127.0.0.1:57226: ALPN for client: b'http/1.1'
+[DEBUG][2026-04-04 18:24:22,927][seleniumwire.server] 127.0.0.1:65010: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-geraud-pfeiffer-6607296-300x300.jpg)
+[DEBUG][2026-04-04 18:24:22,939][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-geraud-pfeiffer-6607296-300x300.jpg
+[DEBUG][2026-04-04 18:24:22,943][seleniumwire.server] 127.0.0.1:64724: response
+  -> Response(200, image/jpeg, 24.33k)
+[DEBUG][2026-04-04 18:24:22,993][seleniumwire.server] 127.0.0.1:50783: response
+  -> Response(200, application/json; charset=UTF-8, 472b)
+[INFO][2026-04-04 18:24:23,010][seleniumwire.handler] Capturing response: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments 200 OK
+[DEBUG][2026-04-04 18:24:23,043][seleniumwire.server] 127.0.0.1:59827: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-chevanon-photography-312418-300x300.jpg)
+[DEBUG][2026-04-04 18:24:23,044][seleniumwire.server] 127.0.0.1:60784: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-ella-olsson-3026803-300x300.jpg)
+[DEBUG][2026-04-04 18:24:23,046][seleniumwire.server] 127.0.0.1:53411: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-marta-dzedyshko-2067396-300x300.jpg)
+[DEBUG][2026-04-04 18:24:23,054][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-chevanon-photography-312418-300x300.jpg
+[DEBUG][2026-04-04 18:24:23,062][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-marta-dzedyshko-2067396-300x300.jpg
+[DEBUG][2026-04-04 18:24:23,075][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-ella-olsson-3026803-300x300.jpg
+[DEBUG][2026-04-04 18:24:23,081][seleniumwire.server] 127.0.0.1:64724: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-fallon-michael-3551717-300x300.jpg)
+[DEBUG][2026-04-04 18:24:23,087][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-fallon-michael-3551717-300x300.jpg
+[DEBUG][2026-04-04 18:24:23,101][seleniumwire.server] 127.0.0.1:65010: response
+  -> Response(200, image/jpeg, 19.65k)
+[DEBUG][2026-04-04 18:24:23,112][seleniumwire.server] 127.0.0.1:57226: request
+  -> Request(GET /v1/pages/ChRDaHJvbWUvMTQ3LjAuNzcyNy40ORIZCecDCG72Ttp1EgUNu1dWaiH6TDct8Uv6lxIgCS1Ap7Z3dUYQEgUNHqOLUBIFDaQ-9Fchv79rOY1FMLU=?alt=proto)
+[DEBUG][2026-04-04 18:24:23,112][seleniumwire.handler] Not capturing GET request: https://content-autofill.googleapis.com/v1/pages/ChRDaHJvbWUvMTQ3LjAuNzcyNy40ORIZCecDCG72Ttp1EgUNu1dWaiH6TDct8Uv6lxIgCS1Ap7Z3dUYQEgUNHqOLUBIFDaQ-9Fchv79rOY1FMLU=?alt=proto
+[DEBUG][2026-04-04 18:24:23,150][seleniumwire.server] 127.0.0.1:65010: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=4.5.3)
+[DEBUG][2026-04-04 18:24:23,155][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=4.5.3
+[DEBUG][2026-04-04 18:24:23,157][seleniumwire.server] 127.0.0.1:50783: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-natasha-filippovskaya-4394612-scaled.jpg)
+[DEBUG][2026-04-04 18:24:23,165][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-natasha-filippovskaya-4394612-scaled.jpg
+[DEBUG][2026-04-04 18:24:23,196][seleniumwire.server] 127.0.0.1:53411: response
+  -> Response(200, image/jpeg, 17.44k)
+[DEBUG][2026-04-04 18:24:23,224][seleniumwire.server] 127.0.0.1:59827: response
+  -> Response(200, image/jpeg, 11.33k)
+[DEBUG][2026-04-04 18:24:23,237][seleniumwire.server] 127.0.0.1:60784: response
+  -> Response(200, image/jpeg, 28.6k)
+[DEBUG][2026-04-04 18:24:23,247][seleniumwire.server] 127.0.0.1:64724: response
+  -> Response(200, image/jpeg, 17.28k)
+[DEBUG][2026-04-04 18:24:23,268][seleniumwire.server] 127.0.0.1:57226: response
+  -> Response(200, text/plain, 61b)
+[DEBUG][2026-04-04 18:24:23,284][seleniumwire.server] 127.0.0.1:54781: clientconnect
+[DEBUG][2026-04-04 18:24:23,301][seleniumwire.server] 127.0.0.1:65010: response
+  -> Response(200, text/css, 6.6k)
+[DEBUG][2026-04-04 18:24:23,329][seleniumwire.server] 127.0.0.1:54781: Set new server address: content-autofill.googleapis.com:443
+[DEBUG][2026-04-04 18:24:23,364][seleniumwire.server] 127.0.0.1:54781: serverconnect
+  -> ('content-autofill.googleapis.com', 443)
+[DEBUG][2026-04-04 18:24:23,373][seleniumwire.server] 127.0.0.1:53411: request
+  -> Request(GET /wp-content/themes/accesspress-store/fonts/fontawesome-webfont.woff2?v=4.7.0)
+[DEBUG][2026-04-04 18:24:23,376][seleniumwire.server] 127.0.0.1:54781: Establish TLS with server
+[DEBUG][2026-04-04 18:24:23,382][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/themes/accesspress-store/fonts/fontawesome-webfont.woff2?v=4.7.0
+[DEBUG][2026-04-04 18:24:23,387][seleniumwire.server] 127.0.0.1:57226: request
+  -> Request(GET /v1/pages/ChRDaHJvbWUvMTQ3LjAuNzcyNy40ORIZCecDCG72Ttp1EgUNu1dWaiH6TDct8Uv6lxIgCS1Ap7Z3dUYQEgUNHqOLUBIFDaQ-9Fchv79rOY1FMLU=?alt=proto)
+[DEBUG][2026-04-04 18:24:23,390][seleniumwire.handler] Not capturing GET request: https://content-autofill.googleapis.com/v1/pages/ChRDaHJvbWUvMTQ3LjAuNzcyNy40ORIZCecDCG72Ttp1EgUNu1dWaiH6TDct8Uv6lxIgCS1Ap7Z3dUYQEgUNHqOLUBIFDaQ-9Fchv79rOY1FMLU=?alt=proto
+[DEBUG][2026-04-04 18:24:23,463][seleniumwire.server] 127.0.0.1:57226: response
+  -> Response(200, text/plain, 61b)
+[DEBUG][2026-04-04 18:24:23,520][seleniumwire.server] 127.0.0.1:54781: ALPN selected by server: http/1.1
+[DEBUG][2026-04-04 18:24:23,522][seleniumwire.server] 127.0.0.1:54781: Establish TLS with client
+[DEBUG][2026-04-04 18:24:23,539][seleniumwire.server] 127.0.0.1:54781: ALPN for client: b'http/1.1'
+[DEBUG][2026-04-04 18:24:23,560][seleniumwire.server] 127.0.0.1:53411: response
+  -> Response(200, font/woff2, 75.35k)
+[DEBUG][2026-04-04 18:24:23,699][seleniumwire.server] 127.0.0.1:50783: response
+  -> Response(200, image/jpeg, 830.09k)
+[DEBUG][2026-04-04 18:24:23,722][urllib3.connectionpool] http://localhost:61926 "POST /session/4b3d6a2ba3d213ed1d9d9a486cf42129/url HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:23,728][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:23,733][selenium.webdriver.remote.remote_connection] Finished Request
+[INFO][2026-04-04 18:24:23,736][pages.products_page] Выбираю бортик: Сырный
+[DEBUG][2026-04-04 18:24:23,741][seleniumwire.server] 127.0.0.1:50783: request
+  -> Request(GET /favicon.ico)
+[DEBUG][2026-04-04 18:24:23,741][selenium.webdriver.remote.remote_connection] POST http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/element {'using': 'css selector', 'value': 'select[name="board_pack"]'}
+[DEBUG][2026-04-04 18:24:23,744][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/favicon.ico
+[DEBUG][2026-04-04 18:24:23,793][urllib3.connectionpool] http://localhost:61926 "POST /session/4b3d6a2ba3d213ed1d9d9a486cf42129/element HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:23,793][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.15"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:23,793][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:23,793][selenium.webdriver.remote.remote_connection] GET http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.15/name {}
+[DEBUG][2026-04-04 18:24:23,836][urllib3.connectionpool] http://localhost:61926 "GET /session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.15/name HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:23,836][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":"select"} | headers=HTTPHeaderDict({'Content-Length': '18', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:23,836][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:23,841][selenium.webdriver.remote.remote_connection] GET http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.15/attribute/multiple {}
+[DEBUG][2026-04-04 18:24:23,844][seleniumwire.server] 127.0.0.1:50783: response
+  -> Response(404, text/html, 555b)
+[DEBUG][2026-04-04 18:24:23,876][urllib3.connectionpool] http://localhost:61926 "GET /session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.15/attribute/multiple HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:23,876][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:23,876][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:23,876][pages.products_page] Поле выбора бортика найдено, выбираю нужный вариант
+[DEBUG][2026-04-04 18:24:23,876][selenium.webdriver.remote.remote_connection] POST http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.15/elements {'using': 'xpath', 'value': './/option[normalize-space(.) = "Сырный - 55.00 р."]'}
+[DEBUG][2026-04-04 18:24:23,927][urllib3.connectionpool] http://localhost:61926 "POST /session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.15/elements HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:23,927][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":[{"element-6066-11e4-a52e-4f735466cecf":"f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.33"}]} | headers=HTTPHeaderDict({'Content-Length': '128', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:23,940][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:23,940][selenium.webdriver.remote.remote_connection] GET http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.33/css/visibility {}
+[DEBUG][2026-04-04 18:24:23,987][urllib3.connectionpool] http://localhost:61926 "GET /session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.33/css/visibility HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:23,987][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":"visible"} | headers=HTTPHeaderDict({'Content-Length': '19', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:24,003][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:24,003][selenium.webdriver.remote.remote_connection] GET http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.33/css/display {}
+[DEBUG][2026-04-04 18:24:24,063][urllib3.connectionpool] http://localhost:61926 "GET /session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.33/css/display HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:24,063][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":"block"} | headers=HTTPHeaderDict({'Content-Length': '17', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:24,063][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:24,063][selenium.webdriver.remote.remote_connection] GET http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.33/css/opacity {}
+[DEBUG][2026-04-04 18:24:24,110][urllib3.connectionpool] http://localhost:61926 "GET /session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.33/css/opacity HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:24,119][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":"1"} | headers=HTTPHeaderDict({'Content-Length': '13', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:24,119][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:24,119][selenium.webdriver.remote.remote_connection] GET http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.33/selected {}
+[DEBUG][2026-04-04 18:24:24,176][urllib3.connectionpool] http://localhost:61926 "GET /session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.33/selected HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:24,176][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":false} | headers=HTTPHeaderDict({'Content-Length': '15', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:24,176][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:24,176][selenium.webdriver.remote.remote_connection] GET http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.33/enabled {}
+[DEBUG][2026-04-04 18:24:24,226][urllib3.connectionpool] http://localhost:61926 "GET /session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.33/enabled HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:24,226][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:24,226][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:24,226][selenium.webdriver.remote.remote_connection] POST http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.33/click {}
+[DEBUG][2026-04-04 18:24:24,323][urllib3.connectionpool] http://localhost:61926 "POST /session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.33/click HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:24,324][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:24,326][selenium.webdriver.remote.remote_connection] Finished Request
+[INFO][2026-04-04 18:24:24,326][pages.products_page] Добавляю товар в корзину
+[DEBUG][2026-04-04 18:24:24,329][selenium.webdriver.remote.remote_connection] POST http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/element {'using': 'css selector', 'value': 'button.single_add_to_cart_button'}
+[DEBUG][2026-04-04 18:24:24,377][urllib3.connectionpool] http://localhost:61926 "POST /session/4b3d6a2ba3d213ed1d9d9a486cf42129/element HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:24,377][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.35"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:24,377][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:24,377][selenium.webdriver.remote.remote_connection] POST http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/execute/sync {'script': '/* isDisplayed */return (function(){return (function(){/*\n\n Copyright The Closure Library Authors.\n ...', 'args': [{'element-6066-11e4-a52e-4f735466cecf': 'f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.35'}]}
+[DEBUG][2026-04-04 18:24:24,426][urllib3.connectionpool] http://localhost:61926 "POST /session/4b3d6a2ba3d213ed1d9d9a486cf42129/execute/sync HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:24,426][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:24,426][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:24,426][selenium.webdriver.remote.remote_connection] GET http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.35/enabled {}
+[DEBUG][2026-04-04 18:24:24,476][urllib3.connectionpool] http://localhost:61926 "GET /session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.35/enabled HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:24,476][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":true} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:24,487][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:24,487][pages.products_page] Кнопка 'Добавить в корзину' кликабельна, нажимаю
+[DEBUG][2026-04-04 18:24:24,487][selenium.webdriver.remote.remote_connection] POST http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.35/click {}
+[DEBUG][2026-04-04 18:24:24,761][urllib3.connectionpool] http://localhost:61926 "POST /session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.2877828737312C89572D688DEE6FC593.e.35/click HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:24,761][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:24,770][selenium.webdriver.remote.remote_connection] Finished Request
+[INFO][2026-04-04 18:24:24,770][pages.products_page] Перехожу в корзину
+[DEBUG][2026-04-04 18:24:24,772][selenium.webdriver.remote.remote_connection] POST http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/element {'using': 'css selector', 'value': 'li#menu-item-29 a'}
+[DEBUG][2026-04-04 18:24:24,795][seleniumwire.server] 127.0.0.1:50783: request
+  -> Request(POST /product/%d0%bf%d0%b8%d1%86%d1%86%d0%b0-4-%d0%b2-1/)
+[INFO][2026-04-04 18:24:24,806][seleniumwire.handler] Capturing request: https://pizzeria.skillbox.cc/product/%d0%bf%d0%b8%d1%86%d1%86%d0%b0-4-%d0%b2-1/
+[DEBUG][2026-04-04 18:24:25,121][seleniumwire.server] 127.0.0.1:50783: response
+  -> Response(200, text/html; charset=UTF-8, 60k)
+[INFO][2026-04-04 18:24:25,126][seleniumwire.handler] Capturing response: https://pizzeria.skillbox.cc/product/%d0%bf%d0%b8%d1%86%d1%86%d0%b0-4-%d0%b2-1/ 200 OK
+[DEBUG][2026-04-04 18:24:25,242][seleniumwire.server] 127.0.0.1:53411: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff)
+[DEBUG][2026-04-04 18:24:25,250][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff
+[DEBUG][2026-04-04 18:24:25,265][seleniumwire.server] 127.0.0.1:50783: request
+  -> Request(POST /?wc-ajax=get_refreshed_fragments)
+[INFO][2026-04-04 18:24:25,265][seleniumwire.handler] Capturing request: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments
+[DEBUG][2026-04-04 18:24:25,389][seleniumwire.server] 127.0.0.1:53411: response
+  -> Response(200, font/woff, 13.84k)
+[DEBUG][2026-04-04 18:24:25,427][urllib3.connectionpool] http://localhost:61926 "POST /session/4b3d6a2ba3d213ed1d9d9a486cf42129/element HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:25,427][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.873E22D9A06F63E3AB5690743A43A62E.d.33B6A8245C8BA074A807778FB9518D11.e.64"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:25,427][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:25,427][selenium.webdriver.remote.remote_connection] POST http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.33B6A8245C8BA074A807778FB9518D11.e.64/click {}
+[DEBUG][2026-04-04 18:24:25,457][seleniumwire.server] 127.0.0.1:50783: response
+  -> Response(200, application/json; charset=UTF-8, 2.72k)
+[INFO][2026-04-04 18:24:25,460][seleniumwire.handler] Capturing response: https://pizzeria.skillbox.cc/?wc-ajax=get_refreshed_fragments 200 OK
+[DEBUG][2026-04-04 18:24:25,680][seleniumwire.server] 127.0.0.1:54091: clientconnect
+[DEBUG][2026-04-04 18:24:25,711][seleniumwire.server] 127.0.0.1:50783: request
+  -> Request(GET /cart/)
+[DEBUG][2026-04-04 18:24:25,712][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/cart/
+[DEBUG][2026-04-04 18:24:26,056][seleniumwire.server] 127.0.0.1:50783: response
+  -> Response(200, text/html; charset=UTF-8, 96.39k)
+[DEBUG][2026-04-04 18:24:26,176][seleniumwire.server] 127.0.0.1:50783: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/css/select2.css?ver=4.5.3)
+[DEBUG][2026-04-04 18:24:26,176][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/css/select2.css?ver=4.5.3
+[DEBUG][2026-04-04 18:24:26,195][seleniumwire.server] 127.0.0.1:53411: request
+  -> Request(GET /wp-includes/js/zxcvbn-async.min.js?ver=1.0)
+[DEBUG][2026-04-04 18:24:26,199][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/js/zxcvbn-async.min.js?ver=1.0
+[DEBUG][2026-04-04 18:24:26,206][seleniumwire.server] 127.0.0.1:65010: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/frontend/country-select.min.js?ver=4.5.3)
+[DEBUG][2026-04-04 18:24:26,206][seleniumwire.server] 127.0.0.1:64724: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/frontend/address-i18n.min.js?ver=4.5.3)
+[DEBUG][2026-04-04 18:24:26,206][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/frontend/address-i18n.min.js?ver=4.5.3
+[DEBUG][2026-04-04 18:24:26,206][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/frontend/country-select.min.js?ver=4.5.3
+[DEBUG][2026-04-04 18:24:26,301][seleniumwire.server] 127.0.0.1:50783: response
+  -> Response(200, text/css, 14.7k)
+[DEBUG][2026-04-04 18:24:26,318][seleniumwire.server] 127.0.0.1:53411: response
+  -> Response(200, application/javascript, 351b)
+[DEBUG][2026-04-04 18:24:26,335][seleniumwire.server] 127.0.0.1:64724: response
+  -> Response(200, application/javascript, 2.59k)
+[DEBUG][2026-04-04 18:24:26,351][seleniumwire.server] 127.0.0.1:65010: response
+  -> Response(200, application/javascript, 3.21k)
+[DEBUG][2026-04-04 18:24:26,483][seleniumwire.server] 127.0.0.1:60784: request
+  -> Request(GET /wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=7.4.4)
+[DEBUG][2026-04-04 18:24:26,483][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=7.4.4
+[DEBUG][2026-04-04 18:24:26,516][seleniumwire.server] 127.0.0.1:59827: request
+  -> Request(GET /wp-includes/js/dist/i18n.min.js?ver=4ab02c8fd541b8cfb8952fe260d21f16)
+[DEBUG][2026-04-04 18:24:26,526][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/js/dist/i18n.min.js?ver=4ab02c8fd541b8cfb8952fe260d21f16
+[DEBUG][2026-04-04 18:24:26,535][seleniumwire.server] 127.0.0.1:50783: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/selectWoo/selectWoo.full.min.js?ver=1.0.6)
+[DEBUG][2026-04-04 18:24:26,536][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/selectWoo/selectWoo.full.min.js?ver=1.0.6
+[DEBUG][2026-04-04 18:24:26,548][seleniumwire.server] 127.0.0.1:53411: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/frontend/cart.min.js?ver=4.5.3)
+[DEBUG][2026-04-04 18:24:26,554][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/frontend/cart.min.js?ver=4.5.3
+[DEBUG][2026-04-04 18:24:26,563][seleniumwire.server] 127.0.0.1:64724: request
+  -> Request(GET /wp-admin/js/password-strength-meter.min.js?ver=5.5.7)
+[DEBUG][2026-04-04 18:24:26,565][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-admin/js/password-strength-meter.min.js?ver=5.5.7
+[DEBUG][2026-04-04 18:24:26,571][seleniumwire.server] 127.0.0.1:65010: request
+  -> Request(GET /wp-content/plugins/woocommerce/assets/js/frontend/password-strength-meter.min.js?ver=4.5.3)
+[DEBUG][2026-04-04 18:24:26,574][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/plugins/woocommerce/assets/js/frontend/password-strength-meter.min.js?ver=4.5.3
+[DEBUG][2026-04-04 18:24:26,701][seleniumwire.server] 127.0.0.1:59827: response
+  -> Response(200, application/javascript, 9.33k)
+[DEBUG][2026-04-04 18:24:26,717][seleniumwire.server] 127.0.0.1:60784: response
+  -> Response(200, application/javascript, 96.98k)
+[DEBUG][2026-04-04 18:24:26,733][seleniumwire.server] 127.0.0.1:64724: response
+  -> Response(200, application/javascript, 1.09k)
+[DEBUG][2026-04-04 18:24:26,743][seleniumwire.server] 127.0.0.1:50783: response
+  -> Response(200, application/javascript, 75.37k)
+[DEBUG][2026-04-04 18:24:26,750][seleniumwire.server] 127.0.0.1:53411: response
+  -> Response(200, application/javascript, 7.53k)
+[DEBUG][2026-04-04 18:24:26,759][seleniumwire.server] 127.0.0.1:65010: response
+  -> Response(200, application/javascript, 1.99k)
+[DEBUG][2026-04-04 18:24:26,789][seleniumwire.server] 127.0.0.1:59827: request
+  -> Request(GET /wp-content/uploads/2021/10/pexels-natasha-filippovskaya-4394612-300x300.jpg)
+[DEBUG][2026-04-04 18:24:26,791][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-content/uploads/2021/10/pexels-natasha-filippovskaya-4394612-300x300.jpg
+[DEBUG][2026-04-04 18:24:26,825][urllib3.connectionpool] http://localhost:61926 "POST /session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.33B6A8245C8BA074A807778FB9518D11.e.64/click HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:26,825][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:26,835][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:26,839][pages.cart_page] Получаю выбранную опцию бортика
+[DEBUG][2026-04-04 18:24:26,841][selenium.webdriver.remote.remote_connection] POST http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/element {'using': 'css selector', 'value': 'tr.cart_item'}
+[DEBUG][2026-04-04 18:24:26,873][seleniumwire.server] 127.0.0.1:57226: request
+  -> Request(GET /v1/pages/ChRDaHJvbWUvMTQ3LjAuNzcyNy40ORIZCecDCG72Ttp1EgUNu1dWaiGjR_KvZLmWcBIgCb7MeAWUwWDJEgUNP5cyrBIFDceaXokhWn3sJoR2PNo=?alt=proto)
+[DEBUG][2026-04-04 18:24:26,876][seleniumwire.handler] Not capturing GET request: https://content-autofill.googleapis.com/v1/pages/ChRDaHJvbWUvMTQ3LjAuNzcyNy40ORIZCecDCG72Ttp1EgUNu1dWaiGjR_KvZLmWcBIgCb7MeAWUwWDJEgUNP5cyrBIFDceaXokhWn3sJoR2PNo=?alt=proto
+[DEBUG][2026-04-04 18:24:26,885][seleniumwire.server] 127.0.0.1:65010: request
+  -> Request(GET /wp-includes/js/zxcvbn.min.js)
+[DEBUG][2026-04-04 18:24:26,890][seleniumwire.handler] Not capturing GET request: https://pizzeria.skillbox.cc/wp-includes/js/zxcvbn.min.js
+[DEBUG][2026-04-04 18:24:26,892][urllib3.connectionpool] http://localhost:61926 "POST /session/4b3d6a2ba3d213ed1d9d9a486cf42129/element HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:26,896][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.873E22D9A06F63E3AB5690743A43A62E.d.EB6600A5E38A54385A6A58600A018CA6.e.82"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:26,898][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:26,900][selenium.webdriver.remote.remote_connection] POST http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.EB6600A5E38A54385A6A58600A018CA6.e.82/element {'using': 'css selector', 'value': '.variation dd p'}
+[DEBUG][2026-04-04 18:24:26,934][urllib3.connectionpool] http://localhost:61926 "POST /session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.EB6600A5E38A54385A6A58600A018CA6.e.82/element HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:26,937][seleniumwire.server] 127.0.0.1:59827: response
+  -> Response(200, image/jpeg, 31.54k)
+[DEBUG][2026-04-04 18:24:26,938][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":{"element-6066-11e4-a52e-4f735466cecf":"f.873E22D9A06F63E3AB5690743A43A62E.d.EB6600A5E38A54385A6A58600A018CA6.e.83"}} | headers=HTTPHeaderDict({'Content-Length': '126', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:26,946][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:26,948][selenium.webdriver.remote.remote_connection] GET http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.EB6600A5E38A54385A6A58600A018CA6.e.83/text {}
+[DEBUG][2026-04-04 18:24:26,961][seleniumwire.server] 127.0.0.1:57226: response
+  -> Response(200, text/plain, 61b)
+[DEBUG][2026-04-04 18:24:26,989][urllib3.connectionpool] http://localhost:61926 "GET /session/4b3d6a2ba3d213ed1d9d9a486cf42129/element/f.873E22D9A06F63E3AB5690743A43A62E.d.EB6600A5E38A54385A6A58600A018CA6.e.83/text HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:26,992][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":"Сырный борт"} | headers=HTTPHeaderDict({'Content-Length': '33', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:26,996][seleniumwire.server] 127.0.0.1:54781: request
+  -> Request(GET /v1/pages/ChRDaHJvbWUvMTQ3LjAuNzcyNy40ORIZCecDCG72Ttp1EgUNu1dWaiGjR_KvZLmWcBIgCb7MeAWUwWDJEgUNP5cyrBIFDceaXokhWn3sJoR2PNo=?alt=proto)
+[DEBUG][2026-04-04 18:24:26,996][selenium.webdriver.remote.remote_connection] Finished Request
+[DEBUG][2026-04-04 18:24:26,996][seleniumwire.handler] Not capturing GET request: https://content-autofill.googleapis.com/v1/pages/ChRDaHJvbWUvMTQ3LjAuNzcyNy40ORIZCecDCG72Ttp1EgUNu1dWaiGjR_KvZLmWcBIgCb7MeAWUwWDJEgUNP5cyrBIFDceaXokhWn3sJoR2PNo=?alt=proto
+[INFO][2026-04-04 18:24:26,996][pages.cart_page] Опция бортика: Сырный борт
+[DEBUG][2026-04-04 18:24:27,015][seleniumwire.storage] Cleaning up C:\Users\Liliya\AppData\Local\Temp\.seleniumwire\storage-449f9984-8865-4053-b834-4653a259b538
+[DEBUG][2026-04-04 18:24:27,057][selenium.webdriver.remote.remote_connection] DELETE http://localhost:61926/session/4b3d6a2ba3d213ed1d9d9a486cf42129 {}
+[DEBUG][2026-04-04 18:24:27,476][urllib3.connectionpool] http://localhost:61926 "DELETE /session/4b3d6a2ba3d213ed1d9d9a486cf42129 HTTP/1.1" 200 0
+[DEBUG][2026-04-04 18:24:27,476][selenium.webdriver.remote.remote_connection] Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+[DEBUG][2026-04-04 18:24:27,476][selenium.webdriver.remote.remote_connection] Finished Request

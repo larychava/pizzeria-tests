@@ -5,6 +5,7 @@ from selenium.webdriver.chrome.service import Service
 from pages.base_page import BasePage
 from pages.auth_page import AuthPage
 from pages.products_page import ProductsPage
+from pages.cart_page import CartPage
 from seleniumwire import webdriver
 from selenium.webdriver.chrome.options import Options
 from utils.logger import setup_logger
@@ -66,6 +67,8 @@ def authorized_user_with_cart(browser):
     base.go_to_my_account()
     auth = AuthPage(browser)
     auth.login("testuser2123", "Qwerty123!")
+    cart = CartPage(browser)
+    cart.clear_cart()
     browser.get("https://pizzeria.skillbox.cc/product/пицца-4-в-1/")
     product = ProductsPage(browser)
     product.add_to_cart()
